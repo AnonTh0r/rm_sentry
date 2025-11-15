@@ -1,0 +1,261 @@
+[0.000000] (-) TimerEvent: {}
+[0.000697] (-) JobUnselected: {'identifier': 'armor_detector'}
+[0.000775] (-) JobUnselected: {'identifier': 'armor_executor'}
+[0.000810] (-) JobUnselected: {'identifier': 'armor_tracker'}
+[0.000860] (-) JobUnselected: {'identifier': 'auto_aim_interfaces'}
+[0.000879] (-) JobUnselected: {'identifier': 'behaviortree_ros2'}
+[0.000896] (-) JobUnselected: {'identifier': 'btcpp_ros2_interfaces'}
+[0.000913] (-) JobUnselected: {'identifier': 'btcpp_ros2_samples'}
+[0.000930] (-) JobUnselected: {'identifier': 'hik_camera'}
+[0.000946] (-) JobUnselected: {'identifier': 'referee_interfaces'}
+[0.000962] (-) JobUnselected: {'identifier': 'rm_auto_aim'}
+[0.000979] (-) JobUnselected: {'identifier': 'rm_description'}
+[0.000996] (-) JobUnselected: {'identifier': 'rm_serial_driver'}
+[0.001012] (-) JobUnselected: {'identifier': 'rm_vision_bringup'}
+[0.001028] (-) JobUnselected: {'identifier': 'rosbag2_composable_recorder'}
+[0.001047] (rm_behavior) JobQueued: {'identifier': 'rm_behavior', 'dependencies': OrderedDict([('auto_aim_interfaces', '/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces'), ('btcpp_ros2_interfaces', '/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces'), ('referee_interfaces', '/home/yelle233/rm_vision_sentry/install/referee_interfaces'), ('behaviortree_ros2', '/home/yelle233/rm_vision_sentry/install/behaviortree_ros2')])}
+[0.001079] (rm_behavior) JobStarted: {'identifier': 'rm_behavior'}
+[0.029366] (rm_behavior) JobProgress: {'identifier': 'rm_behavior', 'progress': 'cmake'}
+[0.030948] (rm_behavior) JobProgress: {'identifier': 'rm_behavior', 'progress': 'build'}
+[0.032202] (rm_behavior) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yelle233/rm_vision_sentry/build/rm_behavior', '--', '-j4', '-l4'], 'cwd': '/home/yelle233/rm_vision_sentry/build/rm_behavior', 'env': OrderedDict([('G2O_ROOT', '/usr/local'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'yelle233'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32'), ('HOME', '/home/yelle233'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.99.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1209'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle233'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yelle233'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/yelle233/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/yelle233/Groot2:/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/yelle233/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle233/Groot2'), ('SESSION_MANAGER', 'local/navi-nuc:@/tmp/.ICE-unix/1209,unix/navi-nuc:/tmp/.ICE-unix/1209'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7fa6c2c2_9588_47bb_b1f3_4c18b671282c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-76c340b7b013c85a.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/yelle233/.config/Code/User/workspaceStorage/d7d1c1877a44fb484752474f41cf0ed9/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SV5PF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-0ba374031b.sock'), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yelle233/rm_vision_sentry/build/rm_behavior'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('MVCAM_SDK_VERSION', '4.6.1'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/opt/ros/humble'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib')]), 'shell': False}
+[0.099470] (-) TimerEvent: {}
+[0.146475] (rm_behavior) StdoutLine: {'line': b'[  7%] Built target rm_behavior_server\n'}
+[0.200432] (-) TimerEvent: {}
+[0.203367] (rm_behavior) StdoutLine: {'line': b'[ 14%] Built target rm_behavior_client\n'}
+[0.257571] (rm_behavior) StdoutLine: {'line': b'[ 21%] Built target action_client\n'}
+[0.300592] (-) TimerEvent: {}
+[0.319805] (rm_behavior) StdoutLine: {'line': b'[ 28%] Built target home_check\n'}
+[0.365395] (rm_behavior) StdoutLine: {'line': b'[ 35%] Built target rfid_check\n'}
+[0.400718] (-) TimerEvent: {}
+[0.413028] (rm_behavior) StdoutLine: {'line': b'[ 42%] Built target status_check\n'}
+[0.459566] (rm_behavior) StdoutLine: {'line': b'[ 50%] Built target game_status_check\n'}
+[0.500856] (-) TimerEvent: {}
+[0.509936] (rm_behavior) StdoutLine: {'line': b'[ 57%] Built target enemy_detected\n'}
+[0.535277] (rm_behavior) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target set_operating_mode\x1b[0m\n'}
+[0.573589] (rm_behavior) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o\x1b[0m\n'}
+[0.602365] (-) TimerEvent: {}
+[0.702757] (-) TimerEvent: {}
+[0.803347] (-) TimerEvent: {}
+[0.903689] (-) TimerEvent: {}
+[1.004068] (-) TimerEvent: {}
+[1.104674] (-) TimerEvent: {}
+[1.205036] (-) TimerEvent: {}
+[1.308542] (-) TimerEvent: {}
+[1.409459] (-) TimerEvent: {}
+[1.511018] (-) TimerEvent: {}
+[1.614319] (-) TimerEvent: {}
+[1.714672] (-) TimerEvent: {}
+[1.815141] (-) TimerEvent: {}
+[1.915523] (-) TimerEvent: {}
+[2.015861] (-) TimerEvent: {}
+[2.116227] (-) TimerEvent: {}
+[2.216574] (-) TimerEvent: {}
+[2.316876] (-) TimerEvent: {}
+[2.418185] (-) TimerEvent: {}
+[2.518872] (-) TimerEvent: {}
+[2.619198] (-) TimerEvent: {}
+[2.719560] (-) TimerEvent: {}
+[2.819861] (-) TimerEvent: {}
+[2.920747] (-) TimerEvent: {}
+[3.021112] (-) TimerEvent: {}
+[3.121504] (-) TimerEvent: {}
+[3.221805] (-) TimerEvent: {}
+[3.322203] (-) TimerEvent: {}
+[3.422648] (-) TimerEvent: {}
+[3.523196] (-) TimerEvent: {}
+[3.624009] (-) TimerEvent: {}
+[3.724361] (-) TimerEvent: {}
+[3.824736] (-) TimerEvent: {}
+[3.925107] (-) TimerEvent: {}
+[4.025436] (-) TimerEvent: {}
+[4.126014] (-) TimerEvent: {}
+[4.226566] (-) TimerEvent: {}
+[4.326884] (-) TimerEvent: {}
+[4.427746] (-) TimerEvent: {}
+[4.528622] (-) TimerEvent: {}
+[4.629747] (-) TimerEvent: {}
+[4.730201] (-) TimerEvent: {}
+[4.831097] (-) TimerEvent: {}
+[4.931626] (-) TimerEvent: {}
+[5.032003] (-) TimerEvent: {}
+[5.132384] (-) TimerEvent: {}
+[5.232738] (-) TimerEvent: {}
+[5.333095] (-) TimerEvent: {}
+[5.433456] (-) TimerEvent: {}
+[5.533810] (-) TimerEvent: {}
+[5.634148] (-) TimerEvent: {}
+[5.734502] (-) TimerEvent: {}
+[5.834848] (-) TimerEvent: {}
+[5.935267] (-) TimerEvent: {}
+[6.035591] (-) TimerEvent: {}
+[6.135939] (-) TimerEvent: {}
+[6.236270] (-) TimerEvent: {}
+[6.338022] (-) TimerEvent: {}
+[6.438373] (-) TimerEvent: {}
+[6.538700] (-) TimerEvent: {}
+[6.639007] (-) TimerEvent: {}
+[6.739330] (-) TimerEvent: {}
+[6.839642] (-) TimerEvent: {}
+[6.939957] (-) TimerEvent: {}
+[7.040299] (-) TimerEvent: {}
+[7.140612] (-) TimerEvent: {}
+[7.240912] (-) TimerEvent: {}
+[7.341228] (-) TimerEvent: {}
+[7.441948] (-) TimerEvent: {}
+[7.542740] (-) TimerEvent: {}
+[7.643127] (-) TimerEvent: {}
+[7.743444] (-) TimerEvent: {}
+[7.843835] (-) TimerEvent: {}
+[7.944169] (-) TimerEvent: {}
+[8.044497] (-) TimerEvent: {}
+[8.144861] (-) TimerEvent: {}
+[8.207101] (rm_behavior) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libset_operating_mode.so\x1b[0m\n'}
+[8.244957] (-) TimerEvent: {}
+[8.345260] (-) TimerEvent: {}
+[8.445665] (-) TimerEvent: {}
+[8.551426] (-) TimerEvent: {}
+[8.651981] (-) TimerEvent: {}
+[8.752509] (-) TimerEvent: {}
+[8.853865] (-) TimerEvent: {}
+[8.954240] (-) TimerEvent: {}
+[8.990098] (rm_behavior) StdoutLine: {'line': b'[ 64%] Built target set_operating_mode\n'}
+[9.023836] (rm_behavior) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/set_pose.dir/src/plugins/condition/set_pose.cpp.o\x1b[0m\n'}
+[9.054374] (-) TimerEvent: {}
+[9.155035] (-) TimerEvent: {}
+[9.255440] (-) TimerEvent: {}
+[9.355796] (-) TimerEvent: {}
+[9.456085] (-) TimerEvent: {}
+[9.556382] (-) TimerEvent: {}
+[9.656674] (-) TimerEvent: {}
+[9.757023] (-) TimerEvent: {}
+[9.857333] (-) TimerEvent: {}
+[9.957673] (-) TimerEvent: {}
+[10.058044] (-) TimerEvent: {}
+[10.158400] (-) TimerEvent: {}
+[10.258822] (-) TimerEvent: {}
+[10.359196] (-) TimerEvent: {}
+[10.460383] (-) TimerEvent: {}
+[10.561878] (-) TimerEvent: {}
+[10.662559] (-) TimerEvent: {}
+[10.762928] (-) TimerEvent: {}
+[10.863267] (-) TimerEvent: {}
+[10.963590] (-) TimerEvent: {}
+[11.063999] (-) TimerEvent: {}
+[11.164325] (-) TimerEvent: {}
+[11.264621] (-) TimerEvent: {}
+[11.364926] (-) TimerEvent: {}
+[11.465244] (-) TimerEvent: {}
+[11.565575] (-) TimerEvent: {}
+[11.665878] (-) TimerEvent: {}
+[11.766203] (-) TimerEvent: {}
+[11.866544] (-) TimerEvent: {}
+[11.966873] (-) TimerEvent: {}
+[12.067171] (-) TimerEvent: {}
+[12.167493] (-) TimerEvent: {}
+[12.267847] (-) TimerEvent: {}
+[12.368171] (-) TimerEvent: {}
+[12.468527] (-) TimerEvent: {}
+[12.568860] (-) TimerEvent: {}
+[12.669180] (-) TimerEvent: {}
+[12.769512] (-) TimerEvent: {}
+[12.869847] (-) TimerEvent: {}
+[12.940890] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual BT::NodeStatus rm_behavior::SetPoseCondition::tick()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[12.941156] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:61:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kdeclaration of \xe2\x80\x98\x1b[01m\x1b[Kauto current_pose\x1b[m\x1b[K\xe2\x80\x99 has no initializer\n'}
+[12.941277] (rm_behavior) StderrLine: {'line': b'   61 |     \x1b[01;31m\x1b[Kauto\x1b[m\x1b[K current_pose;\n'}
+[12.941379] (rm_behavior) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[12.941477] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:63:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KPATROL_POSE\x1b[m\x1b[K\xe2\x80\x99\n'}
+[12.941582] (rm_behavior) StderrLine: {'line': b'   63 |     if(target_pose==setpose.\x1b[01;31m\x1b[KPATROL_POSE\x1b[m\x1b[K){\n'}
+[12.941681] (rm_behavior) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.941778] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:64:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KPATROL_POSE\x1b[m\x1b[K\xe2\x80\x99\n'}
+[12.941902] (rm_behavior) StderrLine: {'line': b'   64 |         current_pose=setpose.\x1b[01;31m\x1b[KPATROL_POSE\x1b[m\x1b[K;\n'}
+[12.941999] (rm_behavior) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.942602] (rm_behavior) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[12.942718] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[12.942830] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[12.942933] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[12.943029] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[12.943417] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[12.943526] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[12.943623] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[12.943719] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[12.943843] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[12.943945] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_pose.hpp:30\x1b[m\x1b[K,\n'}
+[12.944043] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:1\x1b[m\x1b[K:\n'}
+[12.944138] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[12.944252] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 before string constant\n'}
+[12.944370] (rm_behavior) StderrLine: {'line': b'   71 |         RCLCPP_INFO(this->logger_ \x1b[01;31m\x1b[K"\xe7\xa7\xbb\xe5\x8a\xa8\xe5\xa7\xbf\xe6\x80\x81\xe6\x8c\x81\xe7\xbb\xad\xe8\xb6\x85180s!"\x1b[m\x1b[K);\n'}
+[12.944474] (rm_behavior) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.944634] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kto match this \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99\n'}
+[12.944897] (rm_behavior) StderrLine: {'line': b'   71 |         \x1b[01;36m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(this->logger_ "\xe7\xa7\xbb\xe5\x8a\xa8\xe5\xa7\xbf\xe6\x80\x81\xe6\x8c\x81\xe7\xbb\xad\xe8\xb6\x85180s!");\n'}
+[12.945071] (rm_behavior) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.945233] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[12.945378] (rm_behavior) StderrLine: {'line': b'   71 |         \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(this->logger_ "\xe7\xa7\xbb\xe5\x8a\xa8\xe5\xa7\xbf\xe6\x80\x81\xe6\x8c\x81\xe7\xbb\xad\xe8\xb6\x85180s!");\n'}
+[12.945506] (rm_behavior) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.945606] (rm_behavior) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[12.945704] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[12.945808] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[12.945930] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[12.946028] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[12.946124] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[12.946219] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[12.947119] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[12.947247] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[12.947631] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[12.947744] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[12.947862] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_pose.hpp:30\x1b[m\x1b[K,\n'}
+[12.947972] (rm_behavior) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:1\x1b[m\x1b[K:\n'}
+[12.948075] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 before string constant\n'}
+[12.948174] (rm_behavior) StderrLine: {'line': b'   71 |         RCLCPP_INFO(this->logger_ \x1b[01;31m\x1b[K"\xe7\xa7\xbb\xe5\x8a\xa8\xe5\xa7\xbf\xe6\x80\x81\xe6\x8c\x81\xe7\xbb\xad\xe8\xb6\x85180s!"\x1b[m\x1b[K);\n'}
+[12.948272] (rm_behavior) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.948369] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kto match this \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99\n'}
+[12.948468] (rm_behavior) StderrLine: {'line': b'   71 |         \x1b[01;36m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(this->logger_ "\xe7\xa7\xbb\xe5\x8a\xa8\xe5\xa7\xbf\xe6\x80\x81\xe6\x8c\x81\xe7\xbb\xad\xe8\xb6\x85180s!");\n'}
+[12.948565] (rm_behavior) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.948661] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[12.948762] (rm_behavior) StderrLine: {'line': b'   71 |         \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(this->logger_ "\xe7\xa7\xbb\xe5\x8a\xa8\xe5\xa7\xbf\xe6\x80\x81\xe6\x8c\x81\xe7\xbb\xad\xe8\xb6\x85180s!");\n'}
+[12.948875] (rm_behavior) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.948973] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[12.949183] (rm_behavior) StderrLine: {'line': b'   71 |         \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(this->logger_ "\xe7\xa7\xbb\xe5\x8a\xa8\xe5\xa7\xbf\xe6\x80\x81\xe6\x8c\x81\xe7\xbb\xad\xe8\xb6\x85180s!");\n'}
+[12.949285] (rm_behavior) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.949380] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[12.949477] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual BT::NodeStatus rm_behavior::SetPoseCondition::tick()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[12.949575] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:81:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KATTACK_POSE\x1b[m\x1b[K\xe2\x80\x99\n'}
+[12.949677] (rm_behavior) StderrLine: {'line': b'   81 |     if(target_pose==setpose.\x1b[01;31m\x1b[KATTACK_POSE\x1b[m\x1b[K){\n'}
+[12.949773] (rm_behavior) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.949888] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:82:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KATTACK_POSE\x1b[m\x1b[K\xe2\x80\x99\n'}
+[12.950008] (rm_behavior) StderrLine: {'line': b'   82 |         current_pose=setpose.\x1b[01;31m\x1b[KATTACK_POSE\x1b[m\x1b[K;\n'}
+[12.950103] (rm_behavior) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.950200] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:99:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KDEFENCE_POSE\x1b[m\x1b[K\xe2\x80\x99\n'}
+[12.950306] (rm_behavior) StderrLine: {'line': b'   99 |     if(target_pose==setpose.\x1b[01;31m\x1b[KDEFENCE_POSE\x1b[m\x1b[K){\n'}
+[12.950402] (rm_behavior) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.950497] (rm_behavior) StderrLine: {'line': b'\x1b[01m\x1b[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:100:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KDEFENCE_POSE\x1b[m\x1b[K\xe2\x80\x99\n'}
+[12.950604] (rm_behavior) StderrLine: {'line': b'  100 |         current_pose=setpose.\x1b[01;31m\x1b[KDEFENCE_POSE\x1b[m\x1b[K;\n'}
+[12.950724] (rm_behavior) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.969951] (-) TimerEvent: {}
+[13.070289] (-) TimerEvent: {}
+[13.170680] (-) TimerEvent: {}
+[13.277858] (-) TimerEvent: {}
+[13.380413] (-) TimerEvent: {}
+[13.480758] (-) TimerEvent: {}
+[13.582627] (-) TimerEvent: {}
+[13.683034] (-) TimerEvent: {}
+[13.783550] (-) TimerEvent: {}
+[13.883872] (-) TimerEvent: {}
+[13.984213] (-) TimerEvent: {}
+[14.084539] (-) TimerEvent: {}
+[14.184855] (-) TimerEvent: {}
+[14.285209] (-) TimerEvent: {}
+[14.385537] (-) TimerEvent: {}
+[14.485858] (-) TimerEvent: {}
+[14.586188] (-) TimerEvent: {}
+[14.686519] (-) TimerEvent: {}
+[14.786918] (-) TimerEvent: {}
+[14.887257] (-) TimerEvent: {}
+[14.987607] (-) TimerEvent: {}
+[15.088130] (-) TimerEvent: {}
+[15.188469] (-) TimerEvent: {}
+[15.223345] (rm_behavior) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/set_pose.dir/build.make:76\xef\xbc\x9aCMakeFiles/set_pose.dir/src/plugins/condition/set_pose.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[15.223681] (rm_behavior) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:418\xef\xbc\x9aCMakeFiles/set_pose.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[15.223856] (rm_behavior) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[15.227001] (rm_behavior) CommandEnded: {'returncode': 2}
+[15.237782] (rm_behavior) JobEnded: {'identifier': 'rm_behavior', 'rc': 2}
+[15.248337] (-) EventReactorShutdown: {}

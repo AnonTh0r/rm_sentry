@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from referee_interfaces/msg/SetPose.msg
+// generated code does not contain a copyright notice
+
+
+module referee_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "机器人姿态切换")
+    struct SetPose {
+      @verbatim (language="comment", text=
+        "从上到下：0,1,2")
+      uint8 patrol_pose;
+
+      uint8 attack_pose;
+
+      uint8 defence_pose;
+
+      uint8 pose;
+    };
+  };
+};

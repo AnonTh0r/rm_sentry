@@ -1,0 +1,13 @@
+{
+  "package_name": "referee_interfaces",
+  "non_idl_tuples": [
+    "/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces:msg/BasicHp.msg",
+    "/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces:msg/Buff.msg",
+    "/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces:msg/EnemyStatus.msg",
+    "/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces:msg/AllyBot.msg",
+    "/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces:msg/GameStatus.msg",
+    "/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces:msg/Rfid.msg",
+    "/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces:msg/OperatingMode.msg",
+    "/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces:msg/SetPose.msg"
+  ]
+}

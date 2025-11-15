@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_generator_py/referee_interfaces/msg/_ally_bot.py

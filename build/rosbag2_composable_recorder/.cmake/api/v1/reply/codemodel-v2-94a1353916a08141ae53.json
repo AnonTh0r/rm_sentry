@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-RelWithDebInfo-453f63581f1a1ffc5726.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rosbag2_composable_recorder",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "composable_recorder::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-composable_recorder-RelWithDebInfo-ba79cb043b4fc05b3ec8.json",
+					"name" : "composable_recorder",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "composable_recorder_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-composable_recorder_node-RelWithDebInfo-849efde4061c3226e4c9.json",
+					"name" : "composable_recorder_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosbag2_composable_recorder_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosbag2_composable_recorder_uninstall-RelWithDebInfo-02da3d5bae320c453223.json",
+					"name" : "rosbag2_composable_recorder_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-RelWithDebInfo-b51be7f86463dd77db7d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/yelle233/rm_vision_sentry/build/rosbag2_composable_recorder",
+		"source" : "/home/yelle233/rm_vision_sentry/rosbag2_composable_recorder"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

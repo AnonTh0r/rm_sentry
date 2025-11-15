@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_generator_c/referee_interfaces/msg/detail/game_status__struct.h

@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_generator_cpp/auto_aim_interfaces/msg/detail/debug_light__type_support.hpp

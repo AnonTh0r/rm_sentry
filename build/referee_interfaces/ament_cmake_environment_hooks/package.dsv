@@ -1,0 +1,4 @@
+source;share/referee_interfaces/local_setup.bash
+source;share/referee_interfaces/local_setup.dsv
+source;share/referee_interfaces/local_setup.sh
+source;share/referee_interfaces/local_setup.zsh

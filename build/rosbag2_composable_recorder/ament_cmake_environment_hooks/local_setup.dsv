@@ -1,0 +1,2 @@
+source;share/rosbag2_composable_recorder/environment/ament_prefix_path.sh
+source;share/rosbag2_composable_recorder/environment/path.sh

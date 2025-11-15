@@ -1,0 +1,326 @@
+[0.143s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'rm_behavior']
+[0.143s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['rm_behavior'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x75b36473e890>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x75b36473e380>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x75b36473e380>>)
+[0.411s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.411s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.411s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.411s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.411s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.411s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.411s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/yelle233/rm_vision_sentry'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extension 'ignore_ament_install'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extensions ['colcon_pkg']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extension 'colcon_pkg'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extensions ['colcon_meta']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extension 'colcon_meta'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extensions ['ros']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extension 'ros'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extensions ['cmake', 'python']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extension 'cmake'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extension 'python'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extensions ['python_setup_py']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim) by extension 'python_setup_py'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_detector) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_detector) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_detector) by extension 'ignore_ament_install'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_detector) by extensions ['colcon_pkg']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_detector) by extension 'colcon_pkg'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_detector) by extensions ['colcon_meta']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_detector) by extension 'colcon_meta'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_detector) by extensions ['ros']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_detector) by extension 'ros'
+[0.446s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_auto_aim/armor_detector' with type 'ros.ament_cmake' and name 'armor_detector'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_executor) by extensions ['ignore', 'ignore_ament_install']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_executor) by extension 'ignore'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_executor) by extension 'ignore_ament_install'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_executor) by extensions ['colcon_pkg']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_executor) by extension 'colcon_pkg'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_executor) by extensions ['colcon_meta']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_executor) by extension 'colcon_meta'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_executor) by extensions ['ros']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_executor) by extension 'ros'
+[0.449s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_auto_aim/armor_executor' with type 'ros.ament_cmake' and name 'armor_executor'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_tracker) by extensions ['ignore', 'ignore_ament_install']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_tracker) by extension 'ignore'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_tracker) by extension 'ignore_ament_install'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_tracker) by extensions ['colcon_pkg']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_tracker) by extension 'colcon_pkg'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_tracker) by extensions ['colcon_meta']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_tracker) by extension 'colcon_meta'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_tracker) by extensions ['ros']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/armor_tracker) by extension 'ros'
+[0.451s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_auto_aim/armor_tracker' with type 'ros.ament_cmake' and name 'armor_tracker'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/auto_aim_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/auto_aim_interfaces) by extension 'ignore'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/auto_aim_interfaces) by extension 'ignore_ament_install'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/auto_aim_interfaces) by extensions ['colcon_pkg']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/auto_aim_interfaces) by extension 'colcon_pkg'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/auto_aim_interfaces) by extensions ['colcon_meta']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/auto_aim_interfaces) by extension 'colcon_meta'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/auto_aim_interfaces) by extensions ['ros']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/auto_aim_interfaces) by extension 'ros'
+[0.452s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_auto_aim/auto_aim_interfaces' with type 'ros.ament_cmake' and name 'auto_aim_interfaces'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extension 'ignore'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extension 'ignore_ament_install'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extensions ['colcon_pkg']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extension 'colcon_pkg'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extensions ['colcon_meta']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extension 'colcon_meta'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extensions ['ros']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extension 'ros'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extensions ['cmake', 'python']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extension 'cmake'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extension 'python'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extensions ['python_setup_py']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/docs) by extension 'python_setup_py'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/rm_auto_aim) by extensions ['ignore', 'ignore_ament_install']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/rm_auto_aim) by extension 'ignore'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/rm_auto_aim) by extension 'ignore_ament_install'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/rm_auto_aim) by extensions ['colcon_pkg']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/rm_auto_aim) by extension 'colcon_pkg'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/rm_auto_aim) by extensions ['colcon_meta']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/rm_auto_aim) by extension 'colcon_meta'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/rm_auto_aim) by extensions ['ros']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(rm_auto_aim/rm_auto_aim) by extension 'ros'
+[0.456s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_auto_aim/rm_auto_aim' with type 'ros.ament_cmake' and name 'rm_auto_aim'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extensions ['ignore', 'ignore_ament_install']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extension 'ignore'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extension 'ignore_ament_install'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extensions ['colcon_pkg']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extension 'colcon_pkg'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extensions ['colcon_meta']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extension 'colcon_meta'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extensions ['ros']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extension 'ros'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extensions ['cmake', 'python']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extension 'cmake'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extension 'python'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extensions ['python_setup_py']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior) by extension 'python_setup_py'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extensions ['ignore', 'ignore_ament_install']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extension 'ignore'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extension 'ignore_ament_install'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extensions ['colcon_pkg']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extension 'colcon_pkg'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extensions ['colcon_meta']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extension 'colcon_meta'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extensions ['ros']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extension 'ros'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extensions ['cmake', 'python']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extension 'cmake'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extension 'python'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extensions ['python_setup_py']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins) by extension 'python_setup_py'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extensions ['ignore', 'ignore_ament_install']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extension 'ignore'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extension 'ignore_ament_install'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extensions ['colcon_pkg']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extension 'colcon_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extensions ['colcon_meta']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extension 'colcon_meta'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extensions ['ros']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extension 'ros'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extensions ['cmake', 'python']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extension 'cmake'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extension 'python'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extensions ['python_setup_py']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2) by extension 'python_setup_py'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2) by extension 'ignore'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2) by extension 'ignore_ament_install'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2) by extensions ['colcon_pkg']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2) by extension 'colcon_pkg'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2) by extensions ['colcon_meta']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2) by extension 'colcon_meta'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2) by extensions ['ros']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2) by extension 'ros'
+[0.461s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2' with type 'ros.ament_cmake' and name 'behaviortree_ros2'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces) by extension 'ignore'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces) by extension 'ignore_ament_install'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces) by extensions ['colcon_pkg']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces) by extension 'colcon_pkg'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces) by extensions ['colcon_meta']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces) by extension 'colcon_meta'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces) by extensions ['ros']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces) by extension 'ros'
+[0.463s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces' with type 'ros.ament_cmake' and name 'btcpp_ros2_interfaces'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples) by extensions ['ignore', 'ignore_ament_install']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples) by extension 'ignore'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples) by extension 'ignore_ament_install'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples) by extensions ['colcon_pkg']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples) by extension 'colcon_pkg'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples) by extensions ['colcon_meta']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples) by extension 'colcon_meta'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples) by extensions ['ros']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples) by extension 'ros'
+[0.465s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples' with type 'ros.ament_cmake' and name 'btcpp_ros2_samples'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/referee_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/referee_interfaces) by extension 'ignore'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/referee_interfaces) by extension 'ignore_ament_install'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/referee_interfaces) by extensions ['colcon_pkg']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/referee_interfaces) by extension 'colcon_pkg'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/referee_interfaces) by extensions ['colcon_meta']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/referee_interfaces) by extension 'colcon_meta'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/referee_interfaces) by extensions ['ros']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/plugins/referee_interfaces) by extension 'ros'
+[0.467s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_behavior/plugins/referee_interfaces' with type 'ros.ament_cmake' and name 'referee_interfaces'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/rm_behavior) by extensions ['ignore', 'ignore_ament_install']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/rm_behavior) by extension 'ignore'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/rm_behavior) by extension 'ignore_ament_install'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/rm_behavior) by extensions ['colcon_pkg']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/rm_behavior) by extension 'colcon_pkg'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/rm_behavior) by extensions ['colcon_meta']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/rm_behavior) by extension 'colcon_meta'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/rm_behavior) by extensions ['ros']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(rm_behavior/rm_behavior) by extension 'ros'
+[0.481s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_behavior/rm_behavior' with type 'ros.ament_cmake' and name 'rm_behavior'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(rm_description) by extensions ['ignore', 'ignore_ament_install']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(rm_description) by extension 'ignore'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(rm_description) by extension 'ignore_ament_install'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(rm_description) by extensions ['colcon_pkg']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(rm_description) by extension 'colcon_pkg'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(rm_description) by extensions ['colcon_meta']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(rm_description) by extension 'colcon_meta'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(rm_description) by extensions ['ros']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(rm_description) by extension 'ros'
+[0.483s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_description' with type 'ros.ament_cmake' and name 'rm_description'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(rm_serial_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(rm_serial_driver) by extension 'ignore'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(rm_serial_driver) by extension 'ignore_ament_install'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(rm_serial_driver) by extensions ['colcon_pkg']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(rm_serial_driver) by extension 'colcon_pkg'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(rm_serial_driver) by extensions ['colcon_meta']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(rm_serial_driver) by extension 'colcon_meta'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(rm_serial_driver) by extensions ['ros']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(rm_serial_driver) by extension 'ros'
+[0.486s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_serial_driver' with type 'ros.ament_cmake' and name 'rm_serial_driver'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(rm_vision_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(rm_vision_bringup) by extension 'ignore'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(rm_vision_bringup) by extension 'ignore_ament_install'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(rm_vision_bringup) by extensions ['colcon_pkg']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(rm_vision_bringup) by extension 'colcon_pkg'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(rm_vision_bringup) by extensions ['colcon_meta']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(rm_vision_bringup) by extension 'colcon_meta'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(rm_vision_bringup) by extensions ['ros']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(rm_vision_bringup) by extension 'ros'
+[0.488s] DEBUG:colcon.colcon_core.package_identification:Package 'rm_vision_bringup' with type 'ros.ament_cmake' and name 'rm_vision_bringup'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_hik_camera) by extensions ['ignore', 'ignore_ament_install']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_hik_camera) by extension 'ignore'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_hik_camera) by extension 'ignore_ament_install'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_hik_camera) by extensions ['colcon_pkg']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_hik_camera) by extension 'colcon_pkg'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_hik_camera) by extensions ['colcon_meta']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_hik_camera) by extension 'colcon_meta'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_hik_camera) by extensions ['ros']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_hik_camera) by extension 'ros'
+[0.490s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_hik_camera' with type 'ros.ament_cmake' and name 'hik_camera'
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(rosbag2_composable_recorder) by extensions ['ignore', 'ignore_ament_install']
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(rosbag2_composable_recorder) by extension 'ignore'
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(rosbag2_composable_recorder) by extension 'ignore_ament_install'
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(rosbag2_composable_recorder) by extensions ['colcon_pkg']
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(rosbag2_composable_recorder) by extension 'colcon_pkg'
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(rosbag2_composable_recorder) by extensions ['colcon_meta']
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(rosbag2_composable_recorder) by extension 'colcon_meta'
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(rosbag2_composable_recorder) by extensions ['ros']
+[0.491s] Level 1:colcon.colcon_core.package_identification:_identify(rosbag2_composable_recorder) by extension 'ros'
+[0.492s] DEBUG:colcon.colcon_core.package_identification:Package 'rosbag2_composable_recorder' with type 'ros.ament_cmake' and name 'rosbag2_composable_recorder'
+[0.492s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.492s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.492s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.492s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.492s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.527s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'auto_aim_interfaces' in 'rm_auto_aim/auto_aim_interfaces'
+[0.527s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'btcpp_ros2_interfaces' in 'rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_interfaces'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'hik_camera' in 'ros2_hik_camera'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'referee_interfaces' in 'rm_behavior/plugins/referee_interfaces'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rm_description' in 'rm_description'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rosbag2_composable_recorder' in 'rosbag2_composable_recorder'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'armor_detector' in 'rm_auto_aim/armor_detector'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'armor_executor' in 'rm_auto_aim/armor_executor'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'behaviortree_ros2' in 'rm_behavior/plugins/BehaviorTree.ROS2/behaviortree_ros2'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rm_serial_driver' in 'rm_serial_driver'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'armor_tracker' in 'rm_auto_aim/armor_tracker'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'btcpp_ros2_samples' in 'rm_behavior/plugins/BehaviorTree.ROS2/btcpp_ros2_samples'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rm_auto_aim' in 'rm_auto_aim/rm_auto_aim'
+[0.528s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rm_vision_bringup' in 'rm_vision_bringup'
+[0.529s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.529s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.533s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 15 installed packages in /home/yelle233/rm_vision_sentry/install
+[0.536s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 348 installed packages in /opt/ros/humble
+[0.538s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'rm_behavior' build argument 'cmake_args' from command line to 'None'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'rm_behavior' build argument 'cmake_target' from command line to 'None'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'rm_behavior' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'rm_behavior' build argument 'cmake_clean_cache' from command line to 'False'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'rm_behavior' build argument 'cmake_clean_first' from command line to 'False'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'rm_behavior' build argument 'cmake_force_configure' from command line to 'False'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'rm_behavior' build argument 'ament_cmake_args' from command line to 'None'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'rm_behavior' build argument 'catkin_cmake_args' from command line to 'None'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'rm_behavior' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.606s] DEBUG:colcon.colcon_core.verb:Building package 'rm_behavior' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yelle233/rm_vision_sentry/build/rm_behavior', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yelle233/rm_vision_sentry/install/rm_behavior', 'merge_install': False, 'path': '/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior', 'symlink_install': True, 'test_result_base': None}
+[0.607s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.608s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.608s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior' with build type 'ament_cmake'
+[0.608s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior'
+[0.611s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.612s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.612s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.650s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yelle233/rm_vision_sentry/build/rm_behavior': CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/rm_behavior -- -j4 -l4
+[8.094s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yelle233/rm_vision_sentry/build/rm_behavior' returned '2': CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/rm_behavior -- -j4 -l4
+[8.095s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rm_behavior)
+[8.099s] Level 1:colcon.colcon_core.environment:checking '/home/yelle233/rm_vision_sentry/install/rm_behavior' for CMake module files
+[8.099s] Level 1:colcon.colcon_core.environment:checking '/home/yelle233/rm_vision_sentry/install/rm_behavior' for CMake config files
+[8.100s] Level 1:colcon.colcon_core.environment:checking '/home/yelle233/rm_vision_sentry/install/rm_behavior/bin'
+[8.100s] Level 1:colcon.colcon_core.environment:checking '/home/yelle233/rm_vision_sentry/install/rm_behavior/lib/pkgconfig/rm_behavior.pc'
+[8.101s] Level 1:colcon.colcon_core.environment:checking '/home/yelle233/rm_vision_sentry/install/rm_behavior/lib/python3.10/site-packages'
+[8.101s] Level 1:colcon.colcon_core.environment:checking '/home/yelle233/rm_vision_sentry/install/rm_behavior/bin'
+[8.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.ps1'
+[8.103s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.dsv'
+[8.104s] INFO:colcon.colcon_core.shell:Creating package script '/home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.sh'
+[8.104s] INFO:colcon.colcon_core.shell:Creating package script '/home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.bash'
+[8.106s] INFO:colcon.colcon_core.shell:Creating package script '/home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.zsh'
+[8.106s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yelle233/rm_vision_sentry/install/rm_behavior/share/colcon-core/packages/rm_behavior)
+[8.118s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[8.118s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[8.118s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[8.118s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[8.128s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[8.129s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[8.129s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[8.145s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[8.146s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yelle233/rm_vision_sentry/install/local_setup.ps1'
+[8.147s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/yelle233/rm_vision_sentry/install/_local_setup_util_ps1.py'
+[8.149s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yelle233/rm_vision_sentry/install/setup.ps1'
+[8.153s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yelle233/rm_vision_sentry/install/local_setup.sh'
+[8.154s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/yelle233/rm_vision_sentry/install/_local_setup_util_sh.py'
+[8.155s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yelle233/rm_vision_sentry/install/setup.sh'
+[8.157s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yelle233/rm_vision_sentry/install/local_setup.bash'
+[8.158s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yelle233/rm_vision_sentry/install/setup.bash'
+[8.159s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yelle233/rm_vision_sentry/install/local_setup.zsh'
+[8.160s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yelle233/rm_vision_sentry/install/setup.zsh'

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4">
+    <SetBlackboard>
+        <entry key="target_mode" value="0" />
+        <entry key="target_pose" value="0" />
+    </SetBlackboard>
+    <BehaviorTree ID="ModeSwitch">
+        <Sequence>
+            <GameStatusCheck game_status="{@referee_gameStatus}" time_limit="1"/>
+            <Sleep msec="3000"/>
+            <!-- 游戏开始时设置机器人模式为0 -->
+            <Sequence>
+                <StatusCheck sentry_hp_limit="400" projectile_allowance_limit="20"/>
+                <SetOperatingMode target_mode="0"/>
+            </Sequence>
+            
+            <!-- 根据哨兵血量设置姿态 -->
+            <Selector>
+                <!-- 血量在300到400之间，姿态为1 -->
+                <Sequence>
+                    <StatusCheck sentry_hp_limit="300" projectile_allowance_limit="0"/>
+                    <SetPose target_pose="1"/>
+                </Sequence>
+                
+                <!-- 血量在200到300之间，姿态为0 -->
+                <Sequence>
+                    <StatusCheck sentry_hp_limit="200" projectile_allowance_limit="0"/>
+                    <SetPose target_pose="0"/>
+                </Sequence>
+                
+                <!-- 血量在0到200之间，姿态为2 -->
+                <Sequence>
+                    <StatusCheck sentry_hp_limit="0" projectile_allowance_limit="0"/>
+                    <SetPose target_pose="2"/>
+                </Sequence>
+            </Selector>
+            
+        </Sequence>
+    </BehaviorTree>
+</root>

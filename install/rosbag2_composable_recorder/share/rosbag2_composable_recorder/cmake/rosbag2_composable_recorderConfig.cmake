@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/build/rosbag2_composable_recorder/ament_cmake_core/rosbag2_composable_recorderConfig.cmake

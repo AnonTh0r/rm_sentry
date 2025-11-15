@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+
+  <!-- 主树：带 HP 检测的多点导航 -->
+  <BehaviorTree ID="MainTree">
+
+    <!--
+      HpGuardedMultiNav:
+      条件分支：HP >= sentry_hp_limit 时执行原本的多点导航
+      else 分支：HP < sentry_hp_limit 时直接回退到最后标记的点 {retreat_goal}
+    -->
+    <WhileDoElse name="HpGuardedMultiNav">
+
+      <!-- 条件分支：HP 正常，多点导航 -->
+      <Sequence name="MultiPointNavWhenHpOK">
+
+        <!--
+          StatusCheck:
+          - basic_hp 从黑板 {@basic_hp} 读（referee 基本状态）
+          - sentry_hp_limit 写成 300，后续你可以改成参数或 {@sentry_hp_limit}
+          - projectile_allowance_limit 这里不做限制，就写 0
+        -->
+        <StatusCheck
+            sentry_hp_limit="300"
+            projectile_allowance_limit="0"/>
+
+        <!-- ===== 下面是原始的 navigate_through_poses_w_replanning_and_recovery 结构 ===== -->
+        <RecoveryNode name="NavigateRecovery" number_of_retries="10">
+          <PipelineSequence name="NavigateWithReplanning">
+
+            <RateController hz="3.0">
+              <RecoveryNode name="ComputePathThroughPoses" number_of_retries="1">
+                <ReactiveSequence>
+                  <RemovePassedGoals
+                      input_goals="{goals}"
+                      output_goals="{goals}"
+                      radius="0.7"/>
+
+                  <!--
+                    ComputePathThroughPoses：
+                    - goals：假定由 RViz / FollowWaypoints 插件写入 {goals}（Pose 数组）
+                    - path：内部用来传给 FollowPath
+                  -->
+                  <ComputePathThroughPoses
+                      goals="{goals}"
+                      path="{path}"
+                      planner_id="GridBased"/>
+                </ReactiveSequence>
+
+                <ClearEntireCostmap
+                    name="ClearGlobalCostmap-Context"
+                    service_name="global_costmap/clear_entirely_global_costmap"/>
+              </RecoveryNode>
+            </RateController>
+
+            <RecoveryNode name="FollowPath" number_of_retries="10">
+              <FollowPath
+                  path="{path}"
+                  controller_id="FollowPath"/>
+
+              <ClearEntireCostmap
+                  name="ClearLocalCostmap-Context"
+                  service_name="local_costmap/clear_entirely_local_costmap"/>
+            </RecoveryNode>
+          </PipelineSequence>
+
+          <ReactiveFallback name="RecoveryFallback">
+            <GoalUpdated/>
+
+            <RoundRobin name="RecoveryActions">
+              <Sequence name="ClearingActions">
+                <ClearEntireCostmap
+                    name="ClearLocalCostmap-Subtree"
+                    service_name="local_costmap/clear_entirely_local_costmap"/>
+                <ClearEntireCostmap
+                    name="ClearGlobalCostmap-Subtree"
+                    service_name="global_costmap/clear_entirely_global_costmap"/>
+              </Sequence>
+
+              <BackUp backup_dist="1.0" backup_speed="1.0"/>
+            </RoundRobin>
+          </ReactiveFallback>
+        </RecoveryNode>
+        <!-- =================== 原始导航子树结束 =================== -->
+
+      </Sequence>
+
+      <!-- else 分支：HP 不足，直接回到最后标出的点 -->
+      <Sequence name="RetreatToLastGoalWhenHpLow">
+        <!--
+          retreat_goal:
+          - 类型 geometry_msgs::msg::PoseStamped
+          - 你可以在上层（比如接收 RViz 多点消息的节点）里，
+            把“最后一个点”写进黑板 key {retreat_goal}
+        -->
+        <Nav2Goal
+            goal="{retreat_goal}"
+            action_client="navigate_to_pose"
+            action_name=""/>
+      </Sequence>
+
+    </WhileDoElse>
+  </BehaviorTree>
+
+</root>

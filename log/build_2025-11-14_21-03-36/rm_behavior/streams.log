@@ -1,0 +1,96 @@
+[0.041s] Invoking command in '/home/yelle233/rm_vision_sentry/build/rm_behavior': CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/rm_behavior -- -j4 -l4
+[0.118s] [35m[1mConsolidate compiler generated dependencies of target rm_behavior_server[0m
+[0.160s] [  7%] Built target rm_behavior_server
+[0.177s] [35m[1mConsolidate compiler generated dependencies of target rm_behavior_client[0m
+[0.217s] [ 14%] Built target rm_behavior_client
+[0.243s] [35m[1mConsolidate compiler generated dependencies of target action_client[0m
+[0.274s] [ 21%] Built target action_client
+[0.291s] [35m[1mConsolidate compiler generated dependencies of target home_check[0m
+[0.324s] [ 28%] Built target home_check
+[0.344s] [35m[1mConsolidate compiler generated dependencies of target rfid_check[0m
+[0.380s] [ 35%] Built target rfid_check
+[0.402s] [35m[1mConsolidate compiler generated dependencies of target status_check[0m
+[0.433s] [ 42%] Built target status_check
+[0.451s] [35m[1mConsolidate compiler generated dependencies of target game_status_check[0m
+[0.480s] [ 50%] Built target game_status_check
+[0.498s] [35m[1mConsolidate compiler generated dependencies of target enemy_detected[0m
+[0.530s] [ 57%] Built target enemy_detected
+[0.564s] [ 60%] [32mBuilding CXX object CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o[0m
+[5.446s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:[m[K In static member function ‘[01m[Kstatic BT::PortsList rm_behavior::SetOperatingModeCondition::providedPorts()[m[K’:
+[5.446s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:11:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kuint8[m[K’ was not declared in this scope; did you mean ‘[01m[Kuint[m[K’?
+[5.447s]    11 |         BT::InputPort<[01;31m[Kuint8[m[K>("target_mode"),
+[5.447s]       |                       [01;31m[K^~~~~[m[K
+[5.447s]       |                       [32m[Kuint[m[K
+[5.447s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:11:29:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KInputPort<<expression error> >(const char [12])[m[K’
+[5.447s]    11 |         [01;31m[KBT::InputPort<uint8>("target_mode")[m[K,
+[5.447s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[5.447s] In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:21[m[K,
+[5.447s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/control_node.h:17[m[K,
+[5.447s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/controls/parallel_node.h:17[m[K,
+[5.448s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/behavior_tree.h:16[m[K,
+[5.448s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp:4[m[K,
+[5.448s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:1[m[K:
+[5.448s] [01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:472:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> std::pair<std::__cxx11::basic_string<char>, BT::PortInfo> BT::InputPort(BT::StringView, BT::StringView)[m[K’
+[5.448s]   472 | [01;36m[KInputPort[m[K(StringView name, StringView description = {})
+[5.448s]       | [01;36m[K^~~~~~~~~[m[K
+[5.448s] [01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:472:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.448s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:11:29:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.448s]    11 |         [01;31m[KBT::InputPort<uint8>("target_mode")[m[K,
+[5.449s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[5.449s] In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:21[m[K,
+[5.449s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/control_node.h:17[m[K,
+[5.449s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/controls/parallel_node.h:17[m[K,
+[5.449s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/behavior_tree.h:16[m[K,
+[5.449s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp:4[m[K,
+[5.449s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:1[m[K:
+[5.449s] [01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:542:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T, class DefaultT> std::pair<std::__cxx11::basic_string<char>, BT::PortInfo> BT::InputPort(BT::StringView, const DefaultT&, BT::StringView)[m[K’
+[5.449s]   542 | [01;36m[KInputPort[m[K(StringView name, const DefaultT& default_value, StringView description)
+[5.450s]       | [01;36m[K^~~~~~~~~[m[K
+[5.450s] [01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:542:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.450s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:11:29:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.450s]    11 |         [01;31m[KBT::InputPort<uint8>("target_mode")[m[K,
+[5.450s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[5.450s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:13:5:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[K{<expression error>}[m[K’ from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[KBT::PortsList[m[K’ {aka ‘[01m[Kstd::unordered_map<std::__cxx11::basic_string<char>, BT::PortInfo>[m[K’}
+[5.450s]    13 |     [01;31m[K}[m[K;
+[5.450s]       |     [01;31m[K^[m[K
+[5.450s]       |     [01;31m[K|[m[K
+[5.450s]       |     [01;31m[K<brace-enclosed initializer list>[m[K
+[5.454s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior::SetOperatingModeCondition::tick()[m[K’:
+[5.454s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:17:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kuint8[m[K’ was not declared in this scope; did you mean ‘[01m[Kuint[m[K’?
+[5.454s]    17 |     auto mode = getInput<[01;31m[Kuint8[m[K>("target_mode");
+[5.454s]       |                          [01;31m[K^~~~~[m[K
+[5.454s]       |                          [32m[Kuint[m[K
+[5.454s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:17:32:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krm_behavior::SetOperatingModeCondition::getInput<<expression error> >(const char [12])[m[K’
+[5.454s]    17 |     auto mode = [01;31m[KgetInput<uint8>("target_mode")[m[K;
+[5.454s]       |                 [01;31m[K~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[5.455s] In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/control_node.h:17[m[K,
+[5.455s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/controls/parallel_node.h:17[m[K,
+[5.455s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/behavior_tree.h:16[m[K,
+[5.455s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp:4[m[K,
+[5.455s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:1[m[K:
+[5.455s] [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:560:15:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::Result BT::TreeNode::getInput(const string&, T&) const[m[K’
+[5.455s]   560 | inline Result [01;36m[KTreeNode[m[K::getInput(const std::string& key, T& destination) const
+[5.455s]       |               [01;36m[K^~~~~~~~[m[K
+[5.456s] [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:560:15:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.456s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:17:32:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.457s]    17 |     auto mode = [01;31m[KgetInput<uint8>("target_mode")[m[K;
+[5.457s]       |                 [01;31m[K~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[5.457s] In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/control_node.h:17[m[K,
+[5.457s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/controls/parallel_node.h:17[m[K,
+[5.457s]                  from [01m[K/opt/ros/humble/include/behaviortree_cpp/behavior_tree.h:16[m[K,
+[5.458s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp:4[m[K,
+[5.458s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:1[m[K:
+[5.458s] [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:270:29:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::Expected<T> BT::TreeNode::getInput(const string&) const[m[K’
+[5.458s]   270 |   [[nodiscard]] Expected<T> [01;36m[KgetInput[m[K(const std::string& key) const
+[5.458s]       |                             [01;36m[K^~~~~~~~[m[K
+[5.459s] [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:270:29:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.459s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:17:32:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.460s]    17 |     auto mode = [01;31m[KgetInput<uint8>("target_mode")[m[K;
+[5.460s]       |                 [01;31m[K~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[5.470s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:18:45:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_mode[m[K’ was not declared in this scope
+[5.470s]    18 |     config().blackboard->set("target_mode", [01;31m[Ktarget_mode[m[K);
+[5.470s]       |                                             [01;31m[K^~~~~~~~~~~[m[K
+[7.481s] gmake[2]: *** [CMakeFiles/set_operating_mode.dir/build.make:76：CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o] 错误 1
+[7.482s] gmake[1]: *** [CMakeFiles/Makefile2:386：CMakeFiles/set_operating_mode.dir/all] 错误 2
+[7.482s] gmake: *** [Makefile:146：all] 错误 2
+[7.485s] Invoked command in '/home/yelle233/rm_vision_sentry/build/rm_behavior' returned '2': CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/rm_behavior -- -j4 -l4

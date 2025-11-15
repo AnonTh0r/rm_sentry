@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from referee_interfaces/msg/OperatingMode.msg
+// generated code does not contain a copyright notice
+
+
+module referee_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "机器人半自动/全自动模式选择" "\n"
+      "从上到下：0,1")
+    struct OperatingMode {
+      uint8 full_auto;
+
+      uint8 semi_auto;
+    };
+  };
+};

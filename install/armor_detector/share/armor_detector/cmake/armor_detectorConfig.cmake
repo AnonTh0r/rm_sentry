@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/build/armor_detector/ament_cmake_core/armor_detectorConfig.cmake

@@ -1,0 +1,381 @@
+[0.016s] Invoking command in '/home/yelle233/rm_vision_sentry/build/referee_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yelle233/rm_vision_sentry/install/referee_interfaces
+[0.121s] -- The C compiler identification is GNU 11.4.0
+[0.258s] -- The CXX compiler identification is GNU 11.4.0
+[0.275s] -- Detecting C compiler ABI info
+[0.430s] -- Detecting C compiler ABI info - done
+[0.457s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.458s] -- Detecting C compile features
+[0.459s] -- Detecting C compile features - done
+[0.465s] -- Detecting CXX compiler ABI info
+[0.590s] -- Detecting CXX compiler ABI info - done
+[0.605s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.606s] -- Detecting CXX compile features
+[0.607s] -- Detecting CXX compile features - done
+[0.620s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.935s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.033s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.104s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.113s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.128s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.201s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.300s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.006s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.428s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.956s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.988s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.993s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.036s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.036s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.037s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.037s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.076s] -- Found PythonExtra: .so  
+[3.256s] -- Configuring done
+[3.332s] -- Generating done
+[3.360s] -- Build files have been written to: /home/yelle233/rm_vision_sentry/build/referee_interfaces
+[3.381s] Invoked command in '/home/yelle233/rm_vision_sentry/build/referee_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yelle233/rm_vision_sentry/install/referee_interfaces
+[3.385s] Invoking command in '/home/yelle233/rm_vision_sentry/build/referee_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/referee_interfaces -- -j4 -l4
+[3.492s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[6.335s] [  1%] Built target referee_interfaces__cpp
+[6.377s] [  1%] Built target ament_cmake_python_symlink_referee_interfaces
+[6.393s] [  2%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[8.012s] [  3%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/basic_hp__type_support.cpp.o[0m
+[8.628s] [  4%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/buff__type_support.cpp.o[0m
+[9.154s] [  5%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/enemy_status__type_support.cpp.o[0m
+[9.684s] [  6%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/ally_bot__type_support.cpp.o[0m
+[10.216s] [  8%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/game_status__type_support.cpp.o[0m
+[10.905s] [  9%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/rfid__type_support.cpp.o[0m
+[11.543s] [ 10%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/operating_mode__type_support.cpp.o[0m
+[12.048s] [ 11%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/set_pose__type_support.cpp.o[0m
+[12.562s] [ 12%] [32m[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[12.690s] [ 12%] Built target referee_interfaces__rosidl_typesupport_fastrtps_cpp
+[12.708s] [ 13%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[14.145s] [ 14%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/basic_hp__type_support.cpp.o[0m
+[14.633s] [ 16%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/buff__type_support.cpp.o[0m
+[15.216s] [ 17%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/enemy_status__type_support.cpp.o[0m
+[15.800s] [ 18%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/ally_bot__type_support.cpp.o[0m
+[16.321s] [ 19%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/game_status__type_support.cpp.o[0m
+[16.936s] [ 20%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/rfid__type_support.cpp.o[0m
+[17.426s] [ 21%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/operating_mode__type_support.cpp.o[0m
+[17.914s] [ 22%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/set_pose__type_support.cpp.o[0m
+[18.436s] [ 24%] [32m[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[18.529s] [ 24%] Built target referee_interfaces__rosidl_typesupport_introspection_cpp
+[18.876s] running egg_info
+[18.877s] creating referee_interfaces.egg-info
+[18.877s] writing referee_interfaces.egg-info/PKG-INFO
+[18.877s] writing dependency_links to referee_interfaces.egg-info/dependency_links.txt
+[18.879s] writing top-level names to referee_interfaces.egg-info/top_level.txt
+[18.879s] writing manifest file 'referee_interfaces.egg-info/SOURCES.txt'
+[18.882s] reading manifest file 'referee_interfaces.egg-info/SOURCES.txt'
+[18.883s] writing manifest file 'referee_interfaces.egg-info/SOURCES.txt'
+[18.934s] [ 24%] Built target ament_cmake_python_build_referee_interfaces_egg
+[18.951s] [ 25%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[20.118s] [ 26%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/basic_hp__type_support.cpp.o[0m
+[20.475s] [ 27%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/enemy_status__type_support.cpp.o[0m
+[20.814s] [ 28%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/ally_bot__type_support.cpp.o[0m
+[21.295s] [ 29%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/game_status__type_support.cpp.o[0m
+[21.651s] [ 31%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/rfid__type_support.cpp.o[0m
+[21.995s] [ 32%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/operating_mode__type_support.cpp.o[0m
+[22.365s] [ 33%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/set_pose__type_support.cpp.o[0m
+[22.698s] [ 34%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/buff__type_support.cpp.o[0m
+[23.059s] [ 35%] [32m[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_cpp.so[0m
+[23.117s] [ 35%] Built target referee_interfaces__rosidl_typesupport_cpp
+[23.134s] [ 36%] [34m[1mGenerating C code for ROS interfaces[0m
+[25.151s] [ 37%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/basic_hp__functions.c.o[0m
+[25.211s] [ 39%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/ally_bot__functions.c.o[0m
+[25.279s] [ 40%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/game_status__functions.c.o[0m
+[25.361s] [ 41%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/rfid__functions.c.o[0m
+[25.459s] [ 42%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/operating_mode__functions.c.o[0m
+[25.539s] [ 43%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/set_pose__functions.c.o[0m
+[25.603s] [ 44%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/enemy_status__functions.c.o[0m
+[25.672s] [ 45%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/buff__functions.c.o[0m
+[25.732s] [ 47%] [32m[1mLinking C shared library libreferee_interfaces__rosidl_generator_c.so[0m
+[25.788s] [ 47%] Built target referee_interfaces__rosidl_generator_c
+[25.806s] [ 48%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[27.534s] [ 49%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/basic_hp__type_support_c.cpp.o[0m
+[27.975s] [ 50%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/buff__type_support_c.cpp.o[0m
+[28.424s] [ 51%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/enemy_status__type_support_c.cpp.o[0m
+[28.875s] [ 52%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/ally_bot__type_support_c.cpp.o[0m
+[29.316s] [ 54%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/game_status__type_support_c.cpp.o[0m
+[29.799s] [ 55%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/rfid__type_support_c.cpp.o[0m
+[30.380s] [ 56%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/operating_mode__type_support_c.cpp.o[0m
+[31.129s] [ 57%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/set_pose__type_support_c.cpp.o[0m
+[31.596s] [ 58%] [32m[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[31.708s] [ 58%] Built target referee_interfaces__rosidl_typesupport_fastrtps_c
+[31.727s] [ 59%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[32.950s] [ 60%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/basic_hp__type_support.cpp.o[0m
+[32.997s] [ 62%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/enemy_status__type_support.cpp.o[0m
+[33.044s] [ 63%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/ally_bot__type_support.cpp.o[0m
+[33.102s] [ 64%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/game_status__type_support.cpp.o[0m
+[33.149s] [ 65%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/rfid__type_support.cpp.o[0m
+[33.196s] [ 66%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/operating_mode__type_support.cpp.o[0m
+[33.240s] [ 67%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/set_pose__type_support.cpp.o[0m
+[33.283s] [ 68%] [32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/buff__type_support.cpp.o[0m
+[33.331s] [ 70%] [32m[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_c.so[0m
+[33.413s] [ 70%] Built target referee_interfaces__rosidl_typesupport_c
+[33.430s] [ 71%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[34.914s] [ 72%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/basic_hp__type_support.c.o[0m
+[34.971s] [ 73%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/ally_bot__type_support.c.o[0m
+[35.038s] [ 74%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/game_status__type_support.c.o[0m
+[35.091s] [ 75%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/rfid__type_support.c.o[0m
+[35.154s] [ 77%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/operating_mode__type_support.c.o[0m
+[35.210s] [ 78%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/set_pose__type_support.c.o[0m
+[35.270s] [ 79%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/enemy_status__type_support.c.o[0m
+[35.363s] [ 80%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/buff__type_support.c.o[0m
+[35.464s] [ 81%] [32m[1mLinking C shared library libreferee_interfaces__rosidl_typesupport_introspection_c.so[0m
+[35.569s] [ 81%] Built target referee_interfaces__rosidl_typesupport_introspection_c
+[35.606s] [ 81%] Built target referee_interfaces
+[35.639s] [ 82%] [34m[1mGenerating Python code for ROS interfaces[0m
+[38.451s] [ 82%] Built target referee_interfaces__py
+[38.477s] [ 83%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_basic_hp_s.c.o[0m
+[38.631s] [ 85%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_ally_bot_s.c.o[0m
+[38.780s] [ 86%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_game_status_s.c.o[0m
+[38.914s] [ 87%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_rfid_s.c.o[0m
+[39.072s] [ 88%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_operating_mode_s.c.o[0m
+[39.210s] [ 89%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_set_pose_s.c.o[0m
+[39.353s] [ 90%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_enemy_status_s.c.o[0m
+[39.495s] [ 91%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_buff_s.c.o[0m
+[39.636s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/referee_interfaces/libreferee_interfaces__rosidl_generator_py.so[0m
+[39.698s] [ 93%] Built target referee_interfaces__rosidl_generator_py
+[39.730s] [ 94%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[39.894s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/referee_interfaces/referee_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[39.951s] [ 95%] Built target referee_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[39.981s] [ 96%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[40.152s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/referee_interfaces/referee_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[40.212s] [ 97%] Built target referee_interfaces__rosidl_typesupport_c__pyext
+[40.244s] [ 98%] [32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[40.453s] [100%] [32m[1mLinking C shared library rosidl_generator_py/referee_interfaces/referee_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[40.523s] [100%] Built target referee_interfaces__rosidl_typesupport_introspection_c__pyext
+[40.547s] Invoked command in '/home/yelle233/rm_vision_sentry/build/referee_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/referee_interfaces -- -j4 -l4
+[40.563s] Invoking command in '/home/yelle233/rm_vision_sentry/build/referee_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yelle233/rm_vision_sentry/build/referee_interfaces
+[40.580s] -- Install configuration: ""
+[40.581s] -- Execute custom install script
+[40.583s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/ament_index/resource_index/rosidl_interfaces/referee_interfaces
+[40.601s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/ally_bot.h
+[40.618s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/basic_hp.h
+[40.636s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/buff.h
+[40.648s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__functions.h
+[40.663s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__struct.h
+[40.678s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__type_support.h
+[40.692s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__functions.h
+[40.707s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__struct.h
+[40.720s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__type_support.h
+[40.733s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__functions.h
+[40.748s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__struct.h
+[40.762s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__type_support.h
+[40.775s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__functions.h
+[40.789s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__struct.h
+[40.807s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__type_support.h
+[40.819s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__functions.h
+[40.834s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__struct.h
+[40.848s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__type_support.h
+[40.863s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__functions.h
+[40.880s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__struct.h
+[40.894s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__type_support.h
+[40.910s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__functions.h
+[40.921s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__struct.h
+[40.935s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__type_support.h
+[40.948s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__functions.h
+[40.963s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__struct.h
+[40.977s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__type_support.h
+[40.990s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/enemy_status.h
+[41.003s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/game_status.h
+[41.018s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/operating_mode.h
+[41.035s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rfid.h
+[41.049s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_generator_c__visibility_control.h
+[41.063s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/set_pose.h
+[41.078s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/library_path.sh
+[41.091s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/library_path.dsv
+[41.107s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__rosidl_typesupport_fastrtps_c.h
+[41.120s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__rosidl_typesupport_fastrtps_c.h
+[41.136s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__rosidl_typesupport_fastrtps_c.h
+[41.151s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__rosidl_typesupport_fastrtps_c.h
+[41.165s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__rosidl_typesupport_fastrtps_c.h
+[41.182s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__rosidl_typesupport_fastrtps_c.h
+[41.200s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__rosidl_typesupport_fastrtps_c.h
+[41.215s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__rosidl_typesupport_fastrtps_c.h
+[41.231s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[41.246s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__rosidl_typesupport_introspection_c.h
+[41.260s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__rosidl_typesupport_introspection_c.h
+[41.272s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__rosidl_typesupport_introspection_c.h
+[41.292s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__rosidl_typesupport_introspection_c.h
+[41.311s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__rosidl_typesupport_introspection_c.h
+[41.325s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__rosidl_typesupport_introspection_c.h
+[41.339s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__rosidl_typesupport_introspection_c.h
+[41.361s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__rosidl_typesupport_introspection_c.h
+[41.383s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[41.400s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/ally_bot.hpp
+[41.418s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/basic_hp.hpp
+[41.439s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/buff.hpp
+[41.461s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__builder.hpp
+[41.481s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__struct.hpp
+[41.511s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__traits.hpp
+[41.543s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__type_support.hpp
+[41.567s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__builder.hpp
+[41.584s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__struct.hpp
+[41.603s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__traits.hpp
+[41.631s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__type_support.hpp
+[41.648s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__builder.hpp
+[41.663s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__struct.hpp
+[41.677s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__traits.hpp
+[41.692s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__type_support.hpp
+[41.711s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__builder.hpp
+[41.727s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__struct.hpp
+[41.744s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__traits.hpp
+[41.761s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__type_support.hpp
+[41.776s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__builder.hpp
+[41.793s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__struct.hpp
+[41.809s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__traits.hpp
+[41.826s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__type_support.hpp
+[41.843s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__builder.hpp
+[41.859s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__struct.hpp
+[41.876s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__traits.hpp
+[41.890s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__type_support.hpp
+[41.901s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__builder.hpp
+[41.915s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__struct.hpp
+[41.930s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__traits.hpp
+[41.943s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__type_support.hpp
+[41.956s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__builder.hpp
+[41.968s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__struct.hpp
+[41.981s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__traits.hpp
+[41.995s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__type_support.hpp
+[42.009s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/enemy_status.hpp
+[42.023s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/game_status.hpp
+[42.036s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/operating_mode.hpp
+[42.051s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rfid.hpp
+[42.065s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[42.079s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/set_pose.hpp
+[42.098s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__rosidl_typesupport_fastrtps_cpp.hpp
+[42.118s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__rosidl_typesupport_fastrtps_cpp.hpp
+[42.132s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__rosidl_typesupport_fastrtps_cpp.hpp
+[42.147s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__rosidl_typesupport_fastrtps_cpp.hpp
+[42.161s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__rosidl_typesupport_fastrtps_cpp.hpp
+[42.173s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[42.185s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__rosidl_typesupport_fastrtps_cpp.hpp
+[42.198s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[42.213s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[42.229s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__rosidl_typesupport_introspection_cpp.hpp
+[42.244s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__rosidl_typesupport_introspection_cpp.hpp
+[42.256s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__rosidl_typesupport_introspection_cpp.hpp
+[42.269s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__rosidl_typesupport_introspection_cpp.hpp
+[42.283s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__rosidl_typesupport_introspection_cpp.hpp
+[42.297s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__rosidl_typesupport_introspection_cpp.hpp
+[42.311s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__rosidl_typesupport_introspection_cpp.hpp
+[42.327s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__rosidl_typesupport_introspection_cpp.hpp
+[42.345s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/pythonpath.sh
+[42.359s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/pythonpath.dsv
+[42.373s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[42.385s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[42.399s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[42.413s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[42.427s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/__init__.py
+[42.443s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_c.c
+[42.456s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[42.468s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[42.481s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/libreferee_interfaces__rosidl_generator_py.so
+[42.496s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/__init__.py
+[42.510s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_ally_bot.py
+[42.524s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_ally_bot_s.c
+[42.537s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_basic_hp.py
+[42.551s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_basic_hp_s.c
+[42.565s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_buff.py
+[42.578s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_buff_s.c
+[42.591s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_enemy_status.py
+[42.603s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_enemy_status_s.c
+[42.618s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_game_status.py
+[42.631s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_game_status_s.c
+[42.644s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_operating_mode.py
+[42.658s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_operating_mode_s.c
+[42.671s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_rfid.py
+[42.684s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_rfid_s.c
+[42.699s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_set_pose.py
+[42.713s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_set_pose_s.c
+[42.727s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[42.739s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[42.752s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[42.767s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[42.767s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[42.768s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[42.768s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/BasicHp.idl
+[42.782s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/Buff.idl
+[42.796s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/EnemyStatus.idl
+[42.817s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/AllyBot.idl
+[42.834s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/GameStatus.idl
+[42.849s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/Rfid.idl
+[42.862s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/OperatingMode.idl
+[42.876s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/SetPose.idl
+[42.887s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/BasicHp.msg
+[42.900s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/Buff.msg
+[42.914s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/EnemyStatus.msg
+[42.928s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/AllyBot.msg
+[42.942s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/GameStatus.msg
+[42.955s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/Rfid.msg
+[42.968s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/OperatingMode.msg
+[42.982s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/SetPose.msg
+[42.994s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/ament_index/resource_index/package_run_dependencies/referee_interfaces
+[43.008s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/ament_index/resource_index/parent_prefix_path/referee_interfaces
+[43.023s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/ament_prefix_path.sh
+[43.040s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/ament_prefix_path.dsv
+[43.054s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/path.sh
+[43.068s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/path.dsv
+[43.082s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/local_setup.bash
+[43.095s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/local_setup.sh
+[43.108s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/local_setup.zsh
+[43.122s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/local_setup.dsv
+[43.136s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/package.dsv
+[43.151s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/ament_index/resource_index/packages/referee_interfaces
+[43.170s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/rosidl_cmake-extras.cmake
+[43.189s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[43.207s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[43.222s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[43.235s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[43.249s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[43.266s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[43.280s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfacesConfig.cmake
+[43.294s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfacesConfig-version.cmake
+[43.309s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/package.xml
+[43.323s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_generator_c.so
+[43.324s] -- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_generator_c.so" to ""
+[43.324s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_fastrtps_c.so
+[43.324s] -- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[43.325s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_introspection_c.so
+[43.326s] -- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[43.326s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_c.so
+[43.327s] -- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_c.so" to ""
+[43.327s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[43.328s] -- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[43.329s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_introspection_cpp.so
+[43.330s] -- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[43.330s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_cpp.so
+[43.331s] -- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_cpp.so" to ""
+[43.419s] Listing '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces'...
+[43.420s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/__init__.py'...
+[43.420s] Listing '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg'...
+[43.420s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/__init__.py'...
+[43.420s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_ally_bot.py'...
+[43.420s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_basic_hp.py'...
+[43.420s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_buff.py'...
+[43.420s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_enemy_status.py'...
+[43.420s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_game_status.py'...
+[43.421s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_operating_mode.py'...
+[43.421s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_rfid.py'...
+[43.421s] Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_set_pose.py'...
+[43.427s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_generator_py.so
+[43.428s] -- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_generator_py.so" to ""
+[43.428s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_cExport.cmake
+[43.428s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_cExport-noconfig.cmake
+[43.428s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[43.429s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[43.429s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[43.429s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[43.429s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_cExport.cmake
+[43.430s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[43.430s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_cppExport.cmake
+[43.430s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[43.430s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[43.430s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[43.431s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[43.431s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_cppExport.cmake
+[43.431s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[43.431s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_pyExport.cmake
+[43.432s] -- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[43.437s] Invoked command in '/home/yelle233/rm_vision_sentry/build/referee_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yelle233/rm_vision_sentry/build/referee_interfaces

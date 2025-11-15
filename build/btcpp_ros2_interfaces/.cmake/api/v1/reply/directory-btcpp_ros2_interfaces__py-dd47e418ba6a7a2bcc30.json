@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "btcpp_ros2_interfaces__py",
+		"source" : "/home/yelle233/rm_vision_sentry/build/btcpp_ros2_interfaces/btcpp_ros2_interfaces__py"
+	}
+}

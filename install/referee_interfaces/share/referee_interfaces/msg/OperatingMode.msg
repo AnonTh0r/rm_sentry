@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces/msg/OperatingMode.msg

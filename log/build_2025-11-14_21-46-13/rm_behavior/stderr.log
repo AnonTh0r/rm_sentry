@@ -1,0 +1,74 @@
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior::SetPoseCondition::tick()[m[K’:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:61:5:[m[K [01;31m[Kerror: [m[Kdeclaration of ‘[01m[Kauto current_pose[m[K’ has no initializer
+   61 |     [01;31m[Kauto[m[K current_pose;
+      |     [01;31m[K^~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:63:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KPATROL_POSE[m[K’
+   63 |     if(target_pose==setpose.[01;31m[KPATROL_POSE[m[K){
+      |                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:64:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KPATROL_POSE[m[K’
+   64 |         current_pose=setpose.[01;31m[KPATROL_POSE[m[K;
+      |                              [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_pose.hpp:30[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:1[m[K:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:[m[K In lambda function:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:35:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before string constant
+   71 |         RCLCPP_INFO(this->logger_ [01;31m[K"移动姿态持续超180s!"[m[K);
+      |                                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   71 |         [01;36m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+      |         [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   71 |         [01;31m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_pose.hpp:30[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:1[m[K:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:35:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before string constant
+   71 |         RCLCPP_INFO(this->logger_ [01;31m[K"移动姿态持续超180s!"[m[K);
+      |                                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   71 |         [01;36m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+      |         [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K}[m[K’ token
+   71 |         [01;31m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K}[m[K’ token
+   71 |         [01;31m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior::SetPoseCondition::tick()[m[K’:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:81:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KATTACK_POSE[m[K’
+   81 |     if(target_pose==setpose.[01;31m[KATTACK_POSE[m[K){
+      |                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:82:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KATTACK_POSE[m[K’
+   82 |         current_pose=setpose.[01;31m[KATTACK_POSE[m[K;
+      |                              [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:99:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KDEFENCE_POSE[m[K’
+   99 |     if(target_pose==setpose.[01;31m[KDEFENCE_POSE[m[K){
+      |                             [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:100:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KDEFENCE_POSE[m[K’
+  100 |         current_pose=setpose.[01;31m[KDEFENCE_POSE[m[K;
+      |                              [01;31m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/set_pose.dir/build.make:76：CMakeFiles/set_pose.dir/src/plugins/condition/set_pose.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:418：CMakeFiles/set_pose.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

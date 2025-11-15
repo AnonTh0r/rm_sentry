@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/build/btcpp_ros2_interfaces/rosidl_generator_cpp/btcpp_ros2_interfaces/msg/detail/node_status__struct.hpp

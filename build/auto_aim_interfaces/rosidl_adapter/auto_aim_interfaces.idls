@@ -1,0 +1,12 @@
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Armor.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Armors.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Target.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Send.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/DebugLight.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/DebugLights.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/DebugArmor.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/DebugArmors.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/TrackerInfo.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Velocity.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Referee.idl
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Chassis.idl

@@ -1,0 +1,16 @@
+msg/AllyBot.idl
+msg/AllyBot.msg
+msg/BasicHp.idl
+msg/BasicHp.msg
+msg/Buff.idl
+msg/Buff.msg
+msg/EnemyStatus.idl
+msg/EnemyStatus.msg
+msg/GameStatus.idl
+msg/GameStatus.msg
+msg/OperatingMode.idl
+msg/OperatingMode.msg
+msg/Rfid.idl
+msg/Rfid.msg
+msg/SetPose.idl
+msg/SetPose.msg

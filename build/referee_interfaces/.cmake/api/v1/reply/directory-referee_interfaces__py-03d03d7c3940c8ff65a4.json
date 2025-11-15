@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "referee_interfaces__py",
+		"source" : "/home/yelle233/rm_vision_sentry/build/referee_interfaces/referee_interfaces__py"
+	}
+}

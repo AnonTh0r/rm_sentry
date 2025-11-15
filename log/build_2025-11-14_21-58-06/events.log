@@ -1,0 +1,328 @@
+[0.000000] (-) TimerEvent: {}
+[0.000298] (-) JobUnselected: {'identifier': 'armor_detector'}
+[0.000345] (-) JobUnselected: {'identifier': 'armor_executor'}
+[0.000599] (-) JobUnselected: {'identifier': 'armor_tracker'}
+[0.000727] (-) JobUnselected: {'identifier': 'auto_aim_interfaces'}
+[0.000813] (-) JobUnselected: {'identifier': 'behaviortree_ros2'}
+[0.000916] (-) JobUnselected: {'identifier': 'btcpp_ros2_interfaces'}
+[0.000967] (-) JobUnselected: {'identifier': 'btcpp_ros2_samples'}
+[0.001000] (-) JobUnselected: {'identifier': 'hik_camera'}
+[0.001034] (-) JobUnselected: {'identifier': 'referee_interfaces'}
+[0.001142] (-) JobUnselected: {'identifier': 'rm_auto_aim'}
+[0.001183] (-) JobUnselected: {'identifier': 'rm_description'}
+[0.001216] (-) JobUnselected: {'identifier': 'rm_serial_driver'}
+[0.001249] (-) JobUnselected: {'identifier': 'rm_vision_bringup'}
+[0.001282] (-) JobUnselected: {'identifier': 'rosbag2_composable_recorder'}
+[0.001317] (rm_behavior) JobQueued: {'identifier': 'rm_behavior', 'dependencies': OrderedDict([('auto_aim_interfaces', '/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces'), ('btcpp_ros2_interfaces', '/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces'), ('referee_interfaces', '/home/yelle233/rm_vision_sentry/install/referee_interfaces'), ('behaviortree_ros2', '/home/yelle233/rm_vision_sentry/install/behaviortree_ros2')])}
+[0.001440] (rm_behavior) JobStarted: {'identifier': 'rm_behavior'}
+[0.027172] (rm_behavior) JobProgress: {'identifier': 'rm_behavior', 'progress': 'cmake'}
+[0.028156] (rm_behavior) JobProgress: {'identifier': 'rm_behavior', 'progress': 'build'}
+[0.029623] (rm_behavior) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yelle233/rm_vision_sentry/build/rm_behavior', '--', '-j4', '-l4'], 'cwd': '/home/yelle233/rm_vision_sentry/build/rm_behavior', 'env': OrderedDict([('G2O_ROOT', '/usr/local'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'yelle233'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32'), ('HOME', '/home/yelle233'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.99.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1209'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle233'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yelle233'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/yelle233/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/yelle233/Groot2:/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/yelle233/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle233/Groot2'), ('SESSION_MANAGER', 'local/navi-nuc:@/tmp/.ICE-unix/1209,unix/navi-nuc:/tmp/.ICE-unix/1209'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7fa6c2c2_9588_47bb_b1f3_4c18b671282c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-76c340b7b013c85a.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/yelle233/.config/Code/User/workspaceStorage/d7d1c1877a44fb484752474f41cf0ed9/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SV5PF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-0ba374031b.sock'), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yelle233/rm_vision_sentry/build/rm_behavior'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('MVCAM_SDK_VERSION', '4.6.1'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/opt/ros/humble'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib')]), 'shell': False}
+[0.099371] (-) TimerEvent: {}
+[0.130006] (rm_behavior) StdoutLine: {'line': b'[  7%] Built target rm_behavior_server\n'}
+[0.179343] (rm_behavior) StdoutLine: {'line': b'[ 14%] Built target rm_behavior_client\n'}
+[0.199521] (-) TimerEvent: {}
+[0.232159] (rm_behavior) StdoutLine: {'line': b'[ 21%] Built target action_client\n'}
+[0.277873] (rm_behavior) StdoutLine: {'line': b'[ 28%] Built target home_check\n'}
+[0.299640] (-) TimerEvent: {}
+[0.320815] (rm_behavior) StdoutLine: {'line': b'[ 35%] Built target rfid_check\n'}
+[0.365797] (rm_behavior) StdoutLine: {'line': b'[ 42%] Built target status_check\n'}
+[0.399773] (-) TimerEvent: {}
+[0.421298] (rm_behavior) StdoutLine: {'line': b'[ 50%] Built target game_status_check\n'}
+[0.469247] (rm_behavior) StdoutLine: {'line': b'[ 57%] Built target enemy_detected\n'}
+[0.499957] (-) TimerEvent: {}
+[0.513353] (rm_behavior) StdoutLine: {'line': b'[ 64%] Built target set_operating_mode\n'}
+[0.557609] (rm_behavior) StdoutLine: {'line': b'[ 71%] Built target set_pose\n'}
+[0.600028] (-) TimerEvent: {}
+[0.603948] (rm_behavior) StdoutLine: {'line': b'[ 78%] Built target attack_pose\n'}
+[0.650726] (rm_behavior) StdoutLine: {'line': b'[ 85%] Built target allybot\n'}
+[0.673459] (rm_behavior) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target nav2goal\x1b[0m\n'}
+[0.700299] (-) TimerEvent: {}
+[0.709941] (rm_behavior) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding CXX object CMakeFiles/nav2goal.dir/src/plugins/action/nav2goal.cpp.o\x1b[0m\n'}
+[0.800386] (-) TimerEvent: {}
+[0.900697] (-) TimerEvent: {}
+[1.001011] (-) TimerEvent: {}
+[1.101374] (-) TimerEvent: {}
+[1.201734] (-) TimerEvent: {}
+[1.302227] (-) TimerEvent: {}
+[1.402567] (-) TimerEvent: {}
+[1.502841] (-) TimerEvent: {}
+[1.603168] (-) TimerEvent: {}
+[1.703502] (-) TimerEvent: {}
+[1.803803] (-) TimerEvent: {}
+[1.904083] (-) TimerEvent: {}
+[2.004400] (-) TimerEvent: {}
+[2.104689] (-) TimerEvent: {}
+[2.205008] (-) TimerEvent: {}
+[2.305325] (-) TimerEvent: {}
+[2.405636] (-) TimerEvent: {}
+[2.505984] (-) TimerEvent: {}
+[2.606289] (-) TimerEvent: {}
+[2.706567] (-) TimerEvent: {}
+[2.806901] (-) TimerEvent: {}
+[2.907243] (-) TimerEvent: {}
+[3.007564] (-) TimerEvent: {}
+[3.107874] (-) TimerEvent: {}
+[3.208188] (-) TimerEvent: {}
+[3.308547] (-) TimerEvent: {}
+[3.408871] (-) TimerEvent: {}
+[3.509563] (-) TimerEvent: {}
+[3.609916] (-) TimerEvent: {}
+[3.710589] (-) TimerEvent: {}
+[3.814283] (-) TimerEvent: {}
+[3.915309] (-) TimerEvent: {}
+[4.015960] (-) TimerEvent: {}
+[4.116394] (-) TimerEvent: {}
+[4.217018] (-) TimerEvent: {}
+[4.317527] (-) TimerEvent: {}
+[4.417877] (-) TimerEvent: {}
+[4.518512] (-) TimerEvent: {}
+[4.619832] (-) TimerEvent: {}
+[4.720540] (-) TimerEvent: {}
+[4.823836] (-) TimerEvent: {}
+[4.924280] (-) TimerEvent: {}
+[5.024660] (-) TimerEvent: {}
+[5.125084] (-) TimerEvent: {}
+[5.225450] (-) TimerEvent: {}
+[5.326047] (-) TimerEvent: {}
+[5.427035] (-) TimerEvent: {}
+[5.528315] (-) TimerEvent: {}
+[5.629348] (-) TimerEvent: {}
+[5.730002] (-) TimerEvent: {}
+[5.831381] (-) TimerEvent: {}
+[5.931799] (-) TimerEvent: {}
+[6.032180] (-) TimerEvent: {}
+[6.132524] (-) TimerEvent: {}
+[6.233332] (-) TimerEvent: {}
+[6.333669] (-) TimerEvent: {}
+[6.434005] (-) TimerEvent: {}
+[6.534323] (-) TimerEvent: {}
+[6.634679] (-) TimerEvent: {}
+[6.735022] (-) TimerEvent: {}
+[6.835316] (-) TimerEvent: {}
+[6.935617] (-) TimerEvent: {}
+[7.035973] (-) TimerEvent: {}
+[7.136269] (-) TimerEvent: {}
+[7.236567] (-) TimerEvent: {}
+[7.336864] (-) TimerEvent: {}
+[7.437199] (-) TimerEvent: {}
+[7.537555] (-) TimerEvent: {}
+[7.637862] (-) TimerEvent: {}
+[7.738270] (-) TimerEvent: {}
+[7.838568] (-) TimerEvent: {}
+[7.938890] (-) TimerEvent: {}
+[8.039200] (-) TimerEvent: {}
+[8.139518] (-) TimerEvent: {}
+[8.239811] (-) TimerEvent: {}
+[8.340130] (-) TimerEvent: {}
+[8.440447] (-) TimerEvent: {}
+[8.540728] (-) TimerEvent: {}
+[8.641024] (-) TimerEvent: {}
+[8.741343] (-) TimerEvent: {}
+[8.841627] (-) TimerEvent: {}
+[8.941931] (-) TimerEvent: {}
+[9.042221] (-) TimerEvent: {}
+[9.142532] (-) TimerEvent: {}
+[9.242837] (-) TimerEvent: {}
+[9.343137] (-) TimerEvent: {}
+[9.443437] (-) TimerEvent: {}
+[9.543728] (-) TimerEvent: {}
+[9.644048] (-) TimerEvent: {}
+[9.744359] (-) TimerEvent: {}
+[9.844674] (-) TimerEvent: {}
+[9.944998] (-) TimerEvent: {}
+[10.045424] (-) TimerEvent: {}
+[10.100272] (rm_behavior) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking CXX shared library libnav2goal.so\x1b[0m\n'}
+[10.145543] (-) TimerEvent: {}
+[10.245924] (-) TimerEvent: {}
+[10.346352] (-) TimerEvent: {}
+[10.449831] (-) TimerEvent: {}
+[10.550595] (-) TimerEvent: {}
+[10.650989] (-) TimerEvent: {}
+[10.751310] (-) TimerEvent: {}
+[10.769106] (rm_behavior) StdoutLine: {'line': b'[ 92%] Built target nav2goal\n'}
+[10.805255] (rm_behavior) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding CXX object CMakeFiles/topic_nav2goal.dir/src/plugins/action/topic_nav2goal.cpp.o\x1b[0m\n'}
+[10.851404] (-) TimerEvent: {}
+[10.951717] (-) TimerEvent: {}
+[11.052047] (-) TimerEvent: {}
+[11.153388] (-) TimerEvent: {}
+[11.253721] (-) TimerEvent: {}
+[11.354047] (-) TimerEvent: {}
+[11.454414] (-) TimerEvent: {}
+[11.554886] (-) TimerEvent: {}
+[11.655271] (-) TimerEvent: {}
+[11.757052] (-) TimerEvent: {}
+[11.857385] (-) TimerEvent: {}
+[11.957749] (-) TimerEvent: {}
+[12.058093] (-) TimerEvent: {}
+[12.158452] (-) TimerEvent: {}
+[12.258795] (-) TimerEvent: {}
+[12.359130] (-) TimerEvent: {}
+[12.459529] (-) TimerEvent: {}
+[12.559840] (-) TimerEvent: {}
+[12.660186] (-) TimerEvent: {}
+[12.760555] (-) TimerEvent: {}
+[12.860923] (-) TimerEvent: {}
+[12.961222] (-) TimerEvent: {}
+[13.061537] (-) TimerEvent: {}
+[13.161878] (-) TimerEvent: {}
+[13.262178] (-) TimerEvent: {}
+[13.362664] (-) TimerEvent: {}
+[13.463017] (-) TimerEvent: {}
+[13.563297] (-) TimerEvent: {}
+[13.663569] (-) TimerEvent: {}
+[13.763889] (-) TimerEvent: {}
+[13.864191] (-) TimerEvent: {}
+[13.964743] (-) TimerEvent: {}
+[14.065068] (-) TimerEvent: {}
+[14.165424] (-) TimerEvent: {}
+[14.265757] (-) TimerEvent: {}
+[14.366089] (-) TimerEvent: {}
+[14.466416] (-) TimerEvent: {}
+[14.566759] (-) TimerEvent: {}
+[14.667096] (-) TimerEvent: {}
+[14.767422] (-) TimerEvent: {}
+[14.867753] (-) TimerEvent: {}
+[14.968079] (-) TimerEvent: {}
+[15.068421] (-) TimerEvent: {}
+[15.168766] (-) TimerEvent: {}
+[15.269091] (-) TimerEvent: {}
+[15.369422] (-) TimerEvent: {}
+[15.469758] (-) TimerEvent: {}
+[15.570097] (-) TimerEvent: {}
+[15.670426] (-) TimerEvent: {}
+[15.770791] (-) TimerEvent: {}
+[15.871128] (-) TimerEvent: {}
+[15.971451] (-) TimerEvent: {}
+[16.071798] (-) TimerEvent: {}
+[16.172126] (-) TimerEvent: {}
+[16.272470] (-) TimerEvent: {}
+[16.372845] (-) TimerEvent: {}
+[16.473161] (-) TimerEvent: {}
+[16.573540] (-) TimerEvent: {}
+[16.673885] (-) TimerEvent: {}
+[16.774191] (-) TimerEvent: {}
+[16.874501] (-) TimerEvent: {}
+[16.974781] (-) TimerEvent: {}
+[17.075124] (-) TimerEvent: {}
+[17.175436] (-) TimerEvent: {}
+[17.275740] (-) TimerEvent: {}
+[17.376076] (-) TimerEvent: {}
+[17.476353] (-) TimerEvent: {}
+[17.576701] (-) TimerEvent: {}
+[17.676986] (-) TimerEvent: {}
+[17.777262] (-) TimerEvent: {}
+[17.877545] (-) TimerEvent: {}
+[17.977841] (-) TimerEvent: {}
+[18.078149] (-) TimerEvent: {}
+[18.178454] (-) TimerEvent: {}
+[18.278826] (-) TimerEvent: {}
+[18.379153] (-) TimerEvent: {}
+[18.479530] (-) TimerEvent: {}
+[18.579824] (-) TimerEvent: {}
+[18.680133] (-) TimerEvent: {}
+[18.780465] (-) TimerEvent: {}
+[18.880824] (-) TimerEvent: {}
+[18.981161] (-) TimerEvent: {}
+[19.028829] (rm_behavior) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libtopic_nav2goal.so\x1b[0m\n'}
+[19.081269] (-) TimerEvent: {}
+[19.181818] (-) TimerEvent: {}
+[19.282204] (-) TimerEvent: {}
+[19.382814] (-) TimerEvent: {}
+[19.483552] (-) TimerEvent: {}
+[19.583912] (-) TimerEvent: {}
+[19.689551] (-) TimerEvent: {}
+[19.731582] (rm_behavior) StdoutLine: {'line': b'[100%] Built target topic_nav2goal\n'}
+[19.759721] (rm_behavior) CommandEnded: {'returncode': 0}
+[19.760536] (rm_behavior) JobProgress: {'identifier': 'rm_behavior', 'progress': 'install'}
+[19.785655] (rm_behavior) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yelle233/rm_vision_sentry/build/rm_behavior'], 'cwd': '/home/yelle233/rm_vision_sentry/build/rm_behavior', 'env': OrderedDict([('G2O_ROOT', '/usr/local'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'yelle233'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32'), ('HOME', '/home/yelle233'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.99.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1209'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle233'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yelle233'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/yelle233/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/yelle233/Groot2:/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/yelle233/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle233/Groot2'), ('SESSION_MANAGER', 'local/navi-nuc:@/tmp/.ICE-unix/1209,unix/navi-nuc:/tmp/.ICE-unix/1209'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7fa6c2c2_9588_47bb_b1f3_4c18b671282c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-76c340b7b013c85a.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/yelle233/.config/Code/User/workspaceStorage/d7d1c1877a44fb484752474f41cf0ed9/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SV5PF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-0ba374031b.sock'), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yelle233/rm_vision_sentry/build/rm_behavior'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('MVCAM_SDK_VERSION', '4.6.1'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/opt/ros/humble'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib')]), 'shell': False}
+[19.792864] (-) TimerEvent: {}
+[19.823957] (rm_behavior) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[19.824976] (rm_behavior) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[19.825644] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/rm_behavior/rm_behavior_client\n'}
+[19.856184] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libhome_check.so\n'}
+[19.880483] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/librfid_check.so\n'}
+[19.893047] (-) TimerEvent: {}
+[19.900833] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libstatus_check.so\n'}
+[19.918444] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libgame_status_check.so\n'}
+[19.932919] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libenemy_detected.so\n'}
+[19.948747] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libset_operating_mode.so\n'}
+[19.962887] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libset_pose.so\n'}
+[19.975958] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libattack_pose.so\n'}
+[19.989616] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/liballybot.so\n'}
+[19.993223] (-) TimerEvent: {}
+[20.004636] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libnav2goal.so\n'}
+[20.019368] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libtopic_nav2goal.so\n'}
+[20.034768] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/custom_types.hpp\n'}
+[20.048959] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/allybot.hpp\n'}
+[20.061776] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/attack_pose.hpp\n'}
+[20.074779] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/nav2goal.hpp\n'}
+[20.089608] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/send_goal.hpp\n'}
+[20.093318] (-) TimerEvent: {}
+[20.104699] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/topic_nav2goal.hpp\n'}
+[20.120470] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/tracker_pose.hpp\n'}
+[20.136363] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/buff.hpp\n'}
+[20.150985] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/enemy_detected.hpp\n'}
+[20.166131] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/game_status_check.hpp\n'}
+[20.179559] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/home_check.hpp\n'}
+[20.192169] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/rfid_check.hpp\n'}
+[20.193384] (-) TimerEvent: {}
+[20.206555] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp\n'}
+[20.223705] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/set_pose.hpp\n'}
+[20.241506] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/status_check.hpp\n'}
+[20.256195] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/rm_behavior_client.hpp\n'}
+[20.270773] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/rm_behavior_server.hpp\n'}
+[20.285230] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/library_path.sh\n'}
+[20.293717] (-) TimerEvent: {}
+[20.299820] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/library_path.dsv\n'}
+[20.316589] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libaction_client.so\n'}
+[20.329132] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libhome_check.so\n'}
+[20.341486] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/librfid_check.so\n'}
+[20.355019] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libstatus_check.so\n'}
+[20.369316] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libgame_status_check.so\n'}
+[20.386616] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libenemy_detected.so\n'}
+[20.394060] (-) TimerEvent: {}
+[20.406120] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libset_operating_mode.so\n'}
+[20.425613] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libset_pose.so\n'}
+[20.442344] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libattack_pose.so\n'}
+[20.456540] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/liballybot.so\n'}
+[20.470279] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libnav2goal.so\n'}
+[20.484497] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libtopic_nav2goal.so\n'}
+[20.494149] (-) TimerEvent: {}
+[20.499212] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/rm_behavior/rm_behavior_server\n'}
+[20.512856] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/111.md\n'}
+[20.526776] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/233.xml\n'}
+[20.540722] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/base_behavior.xml\n'}
+[20.554450] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/herofollow.xml\n'}
+[20.568349] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/mode_n_pose.xml\n'}
+[20.581260] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/models.xml\n'}
+[20.593038] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/rm_behavior.xml\n'}
+[20.594232] (-) TimerEvent: {}
+[20.610829] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/launch/rm_behavior_launch.py\n'}
+[20.649224] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/params/rm_behavior.yaml\n'}
+[20.668019] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/package_run_dependencies/rm_behavior\n'}
+[20.684619] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/parent_prefix_path/rm_behavior\n'}
+[20.694334] (-) TimerEvent: {}
+[20.698097] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/ament_prefix_path.sh\n'}
+[20.711045] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/ament_prefix_path.dsv\n'}
+[20.727034] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/path.sh\n'}
+[20.745890] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/path.dsv\n'}
+[20.767867] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.bash\n'}
+[20.785716] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.sh\n'}
+[20.795676] (-) TimerEvent: {}
+[20.803724] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.zsh\n'}
+[20.823377] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.dsv\n'}
+[20.839514] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.dsv\n'}
+[20.856387] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/packages/rm_behavior\n'}
+[20.871678] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/rclcpp_components/rm_behavior\n'}
+[20.888879] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[20.895878] (-) TimerEvent: {}
+[20.905264] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[20.922100] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[20.941951] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/rm_behaviorConfig.cmake\n'}
+[20.964610] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/rm_behaviorConfig-version.cmake\n'}
+[20.985134] (rm_behavior) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.xml\n'}
+[20.997416] (-) TimerEvent: {}
+[21.009054] (rm_behavior) CommandEnded: {'returncode': 0}
+[21.056325] (rm_behavior) JobEnded: {'identifier': 'rm_behavior', 'rc': 0}
+[21.057058] (-) EventReactorShutdown: {}

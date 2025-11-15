@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from referee_interfaces/msg/GameStatus.msg
+// generated code does not contain a copyright notice
+
+
+module referee_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "比赛状态数据 (裁判系统串口协议 V1.7.0 0x0001)")
+    struct GameStatus {
+      @verbatim (language="comment", text=
+        "constants for game progress" "\n"
+        "未开始比赛 0" "\n"
+        "准备阶段 1" "\n"
+        "十五秒裁判系统自检阶段 2" "\n"
+        "五秒倒计时 3" "\n"
+        "比赛中 4" "\n"
+        "比赛结算中 5")
+      uint8 game_progress;
+
+      @verbatim (language="comment", text=
+        "当前阶段剩余时间，单位：秒")
+      int32 stage_remain_time;
+    };
+  };
+};

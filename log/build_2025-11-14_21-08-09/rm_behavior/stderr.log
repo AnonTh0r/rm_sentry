@@ -1,0 +1,7 @@
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior::SetOperatingModeCondition::tick()[m[K’:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:18:45:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_mode[m[K’ was not declared in this scope
+   18 |     config().blackboard->set("target_mode", [01;31m[Ktarget_mode[m[K);
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/set_operating_mode.dir/build.make:76：CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:386：CMakeFiles/set_operating_mode.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

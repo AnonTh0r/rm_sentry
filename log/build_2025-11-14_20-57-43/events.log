@@ -1,0 +1,835 @@
+[0.000000] (-) TimerEvent: {}
+[0.000580] (-) JobUnselected: {'identifier': 'armor_detector'}
+[0.000693] (-) JobUnselected: {'identifier': 'armor_executor'}
+[0.000728] (-) JobUnselected: {'identifier': 'armor_tracker'}
+[0.000761] (-) JobUnselected: {'identifier': 'auto_aim_interfaces'}
+[0.000794] (-) JobUnselected: {'identifier': 'behaviortree_ros2'}
+[0.000831] (-) JobUnselected: {'identifier': 'btcpp_ros2_interfaces'}
+[0.000967] (-) JobUnselected: {'identifier': 'btcpp_ros2_samples'}
+[0.000999] (-) JobUnselected: {'identifier': 'hik_camera'}
+[0.001031] (-) JobUnselected: {'identifier': 'rm_auto_aim'}
+[0.001061] (-) JobUnselected: {'identifier': 'rm_behavior'}
+[0.001091] (-) JobUnselected: {'identifier': 'rm_description'}
+[0.001121] (-) JobUnselected: {'identifier': 'rm_serial_driver'}
+[0.001149] (-) JobUnselected: {'identifier': 'rm_vision_bringup'}
+[0.001179] (-) JobUnselected: {'identifier': 'rosbag2_composable_recorder'}
+[0.001214] (referee_interfaces) JobQueued: {'identifier': 'referee_interfaces', 'dependencies': OrderedDict()}
+[0.001250] (referee_interfaces) JobStarted: {'identifier': 'referee_interfaces'}
+[0.015672] (referee_interfaces) JobProgress: {'identifier': 'referee_interfaces', 'progress': 'cmake'}
+[0.016394] (referee_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/yelle233/rm_vision_sentry/rm_behavior/plugins/referee_interfaces', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/yelle233/rm_vision_sentry/install/referee_interfaces'], 'cwd': '/home/yelle233/rm_vision_sentry/build/referee_interfaces', 'env': OrderedDict([('G2O_ROOT', '/usr/local'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'yelle233'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/yelle233'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.99.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1209'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle233'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yelle233'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/yelle233/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/yelle233/Groot2:/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/yelle233/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle233/Groot2'), ('SESSION_MANAGER', 'local/navi-nuc:@/tmp/.ICE-unix/1209,unix/navi-nuc:/tmp/.ICE-unix/1209'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7fa6c2c2_9588_47bb_b1f3_4c18b671282c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-76c340b7b013c85a.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/yelle233/.config/Code/User/workspaceStorage/d7d1c1877a44fb484752474f41cf0ed9/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SV5PF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-0ba374031b.sock'), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yelle233/rm_vision_sentry/build/referee_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('MVCAM_SDK_VERSION', '4.6.1'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib')]), 'shell': False}
+[0.099531] (-) TimerEvent: {}
+[0.121660] (referee_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199651] (-) TimerEvent: {}
+[0.258857] (referee_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.275606] (referee_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299762] (-) TimerEvent: {}
+[0.400791] (-) TimerEvent: {}
+[0.431097] (referee_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.458600] (referee_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.459039] (referee_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.459696] (referee_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.465997] (referee_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.501143] (-) TimerEvent: {}
+[0.591306] (referee_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.601242] (-) TimerEvent: {}
+[0.605901] (referee_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.606950] (referee_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.608139] (referee_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.621174] (referee_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.701354] (-) TimerEvent: {}
+[0.801945] (-) TimerEvent: {}
+[0.902443] (-) TimerEvent: {}
+[0.935937] (referee_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.002527] (-) TimerEvent: {}
+[1.034339] (referee_interfaces) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.102632] (-) TimerEvent: {}
+[1.104967] (referee_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.114144] (referee_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.129219] (referee_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.202307] (referee_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.202704] (-) TimerEvent: {}
+[1.301093] (referee_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.302832] (-) TimerEvent: {}
+[1.403267] (-) TimerEvent: {}
+[1.504257] (-) TimerEvent: {}
+[1.605892] (-) TimerEvent: {}
+[1.707760] (-) TimerEvent: {}
+[1.808166] (-) TimerEvent: {}
+[1.908470] (-) TimerEvent: {}
+[2.007199] (referee_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.008568] (-) TimerEvent: {}
+[2.108798] (-) TimerEvent: {}
+[2.209158] (-) TimerEvent: {}
+[2.309599] (-) TimerEvent: {}
+[2.409857] (-) TimerEvent: {}
+[2.429326] (referee_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.510036] (-) TimerEvent: {}
+[2.610343] (-) TimerEvent: {}
+[2.710653] (-) TimerEvent: {}
+[2.810964] (-) TimerEvent: {}
+[2.911225] (-) TimerEvent: {}
+[2.956743] (referee_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.989352] (referee_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.993951] (referee_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[3.011326] (-) TimerEvent: {}
+[3.036998] (referee_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[3.037368] (referee_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.037595] (referee_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[3.037904] (referee_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[3.076741] (referee_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[3.111422] (-) TimerEvent: {}
+[3.212445] (-) TimerEvent: {}
+[3.257261] (referee_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.312531] (-) TimerEvent: {}
+[3.332638] (referee_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[3.360472] (referee_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/yelle233/rm_vision_sentry/build/referee_interfaces\n'}
+[3.382371] (referee_interfaces) CommandEnded: {'returncode': 0}
+[3.382975] (referee_interfaces) JobProgress: {'identifier': 'referee_interfaces', 'progress': 'build'}
+[3.383022] (referee_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yelle233/rm_vision_sentry/build/referee_interfaces', '--', '-j4', '-l4'], 'cwd': '/home/yelle233/rm_vision_sentry/build/referee_interfaces', 'env': OrderedDict([('G2O_ROOT', '/usr/local'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'yelle233'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/yelle233'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.99.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1209'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle233'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yelle233'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/yelle233/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/yelle233/Groot2:/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/yelle233/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle233/Groot2'), ('SESSION_MANAGER', 'local/navi-nuc:@/tmp/.ICE-unix/1209,unix/navi-nuc:/tmp/.ICE-unix/1209'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7fa6c2c2_9588_47bb_b1f3_4c18b671282c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-76c340b7b013c85a.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/yelle233/.config/Code/User/workspaceStorage/d7d1c1877a44fb484752474f41cf0ed9/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SV5PF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-0ba374031b.sock'), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yelle233/rm_vision_sentry/build/referee_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('MVCAM_SDK_VERSION', '4.6.1'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib')]), 'shell': False}
+[3.412653] (-) TimerEvent: {}
+[3.492969] (referee_interfaces) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[3.512746] (-) TimerEvent: {}
+[3.613301] (-) TimerEvent: {}
+[3.713628] (-) TimerEvent: {}
+[3.814288] (-) TimerEvent: {}
+[3.914557] (-) TimerEvent: {}
+[4.014878] (-) TimerEvent: {}
+[4.115392] (-) TimerEvent: {}
+[4.215861] (-) TimerEvent: {}
+[4.316349] (-) TimerEvent: {}
+[4.417054] (-) TimerEvent: {}
+[4.517867] (-) TimerEvent: {}
+[4.618174] (-) TimerEvent: {}
+[4.718480] (-) TimerEvent: {}
+[4.819942] (-) TimerEvent: {}
+[4.920386] (-) TimerEvent: {}
+[5.021827] (-) TimerEvent: {}
+[5.122267] (-) TimerEvent: {}
+[5.222953] (-) TimerEvent: {}
+[5.323952] (-) TimerEvent: {}
+[5.425175] (-) TimerEvent: {}
+[5.525860] (-) TimerEvent: {}
+[5.626915] (-) TimerEvent: {}
+[5.727734] (-) TimerEvent: {}
+[5.829735] (-) TimerEvent: {}
+[5.930366] (-) TimerEvent: {}
+[6.030908] (-) TimerEvent: {}
+[6.131335] (-) TimerEvent: {}
+[6.232172] (-) TimerEvent: {}
+[6.332504] (-) TimerEvent: {}
+[6.336344] (referee_interfaces) StdoutLine: {'line': b'[  1%] Built target referee_interfaces__cpp\n'}
+[6.378555] (referee_interfaces) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_symlink_referee_interfaces\n'}
+[6.394515] (referee_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.432626] (-) TimerEvent: {}
+[6.532880] (-) TimerEvent: {}
+[6.633185] (-) TimerEvent: {}
+[6.734155] (-) TimerEvent: {}
+[6.834461] (-) TimerEvent: {}
+[6.934751] (-) TimerEvent: {}
+[7.035078] (-) TimerEvent: {}
+[7.135363] (-) TimerEvent: {}
+[7.235653] (-) TimerEvent: {}
+[7.335992] (-) TimerEvent: {}
+[7.436284] (-) TimerEvent: {}
+[7.536591] (-) TimerEvent: {}
+[7.636953] (-) TimerEvent: {}
+[7.737287] (-) TimerEvent: {}
+[7.838431] (-) TimerEvent: {}
+[7.939834] (-) TimerEvent: {}
+[8.012852] (referee_interfaces) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/basic_hp__type_support.cpp.o\x1b[0m\n'}
+[8.040371] (-) TimerEvent: {}
+[8.140758] (-) TimerEvent: {}
+[8.241150] (-) TimerEvent: {}
+[8.341753] (-) TimerEvent: {}
+[8.443654] (-) TimerEvent: {}
+[8.544069] (-) TimerEvent: {}
+[8.628630] (referee_interfaces) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/buff__type_support.cpp.o\x1b[0m\n'}
+[8.644182] (-) TimerEvent: {}
+[8.744522] (-) TimerEvent: {}
+[8.844824] (-) TimerEvent: {}
+[8.945102] (-) TimerEvent: {}
+[9.045426] (-) TimerEvent: {}
+[9.145767] (-) TimerEvent: {}
+[9.154693] (referee_interfaces) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/enemy_status__type_support.cpp.o\x1b[0m\n'}
+[9.246469] (-) TimerEvent: {}
+[9.346853] (-) TimerEvent: {}
+[9.447507] (-) TimerEvent: {}
+[9.547882] (-) TimerEvent: {}
+[9.648148] (-) TimerEvent: {}
+[9.684853] (referee_interfaces) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/ally_bot__type_support.cpp.o\x1b[0m\n'}
+[9.748293] (-) TimerEvent: {}
+[9.848597] (-) TimerEvent: {}
+[9.948867] (-) TimerEvent: {}
+[10.049207] (-) TimerEvent: {}
+[10.149482] (-) TimerEvent: {}
+[10.217242] (referee_interfaces) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/game_status__type_support.cpp.o\x1b[0m\n'}
+[10.249593] (-) TimerEvent: {}
+[10.350187] (-) TimerEvent: {}
+[10.452013] (-) TimerEvent: {}
+[10.552551] (-) TimerEvent: {}
+[10.655605] (-) TimerEvent: {}
+[10.756257] (-) TimerEvent: {}
+[10.857609] (-) TimerEvent: {}
+[10.906007] (referee_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/rfid__type_support.cpp.o\x1b[0m\n'}
+[10.957840] (-) TimerEvent: {}
+[11.058647] (-) TimerEvent: {}
+[11.159282] (-) TimerEvent: {}
+[11.260072] (-) TimerEvent: {}
+[11.360591] (-) TimerEvent: {}
+[11.461374] (-) TimerEvent: {}
+[11.544557] (referee_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/operating_mode__type_support.cpp.o\x1b[0m\n'}
+[11.561499] (-) TimerEvent: {}
+[11.661823] (-) TimerEvent: {}
+[11.762133] (-) TimerEvent: {}
+[11.862435] (-) TimerEvent: {}
+[11.962728] (-) TimerEvent: {}
+[12.048679] (referee_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/set_pose__type_support.cpp.o\x1b[0m\n'}
+[12.062848] (-) TimerEvent: {}
+[12.163195] (-) TimerEvent: {}
+[12.263484] (-) TimerEvent: {}
+[12.363750] (-) TimerEvent: {}
+[12.464038] (-) TimerEvent: {}
+[12.563217] (referee_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[32m\x1b[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[12.564112] (-) TimerEvent: {}
+[12.664403] (-) TimerEvent: {}
+[12.691323] (referee_interfaces) StdoutLine: {'line': b'[ 12%] Built target referee_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[12.709136] (referee_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[12.764498] (-) TimerEvent: {}
+[12.864782] (-) TimerEvent: {}
+[12.965083] (-) TimerEvent: {}
+[13.065359] (-) TimerEvent: {}
+[13.165642] (-) TimerEvent: {}
+[13.265953] (-) TimerEvent: {}
+[13.366228] (-) TimerEvent: {}
+[13.466526] (-) TimerEvent: {}
+[13.567084] (-) TimerEvent: {}
+[13.667406] (-) TimerEvent: {}
+[13.767728] (-) TimerEvent: {}
+[13.867983] (-) TimerEvent: {}
+[13.968259] (-) TimerEvent: {}
+[14.068589] (-) TimerEvent: {}
+[14.145957] (referee_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/basic_hp__type_support.cpp.o\x1b[0m\n'}
+[14.168721] (-) TimerEvent: {}
+[14.269000] (-) TimerEvent: {}
+[14.369327] (-) TimerEvent: {}
+[14.469704] (-) TimerEvent: {}
+[14.570032] (-) TimerEvent: {}
+[14.633895] (referee_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/buff__type_support.cpp.o\x1b[0m\n'}
+[14.670135] (-) TimerEvent: {}
+[14.770506] (-) TimerEvent: {}
+[14.871416] (-) TimerEvent: {}
+[14.973572] (-) TimerEvent: {}
+[15.074080] (-) TimerEvent: {}
+[15.174442] (-) TimerEvent: {}
+[15.217479] (referee_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/enemy_status__type_support.cpp.o\x1b[0m\n'}
+[15.274587] (-) TimerEvent: {}
+[15.374888] (-) TimerEvent: {}
+[15.475193] (-) TimerEvent: {}
+[15.575683] (-) TimerEvent: {}
+[15.676447] (-) TimerEvent: {}
+[15.776729] (-) TimerEvent: {}
+[15.801051] (referee_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/ally_bot__type_support.cpp.o\x1b[0m\n'}
+[15.876851] (-) TimerEvent: {}
+[15.977180] (-) TimerEvent: {}
+[16.077522] (-) TimerEvent: {}
+[16.177876] (-) TimerEvent: {}
+[16.278313] (-) TimerEvent: {}
+[16.322228] (referee_interfaces) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/game_status__type_support.cpp.o\x1b[0m\n'}
+[16.378453] (-) TimerEvent: {}
+[16.478770] (-) TimerEvent: {}
+[16.579946] (-) TimerEvent: {}
+[16.681794] (-) TimerEvent: {}
+[16.787229] (-) TimerEvent: {}
+[16.887747] (-) TimerEvent: {}
+[16.937467] (referee_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/rfid__type_support.cpp.o\x1b[0m\n'}
+[16.987907] (-) TimerEvent: {}
+[17.088373] (-) TimerEvent: {}
+[17.188845] (-) TimerEvent: {}
+[17.289271] (-) TimerEvent: {}
+[17.389689] (-) TimerEvent: {}
+[17.427505] (referee_interfaces) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/operating_mode__type_support.cpp.o\x1b[0m\n'}
+[17.489935] (-) TimerEvent: {}
+[17.590624] (-) TimerEvent: {}
+[17.691261] (-) TimerEvent: {}
+[17.791627] (-) TimerEvent: {}
+[17.891984] (-) TimerEvent: {}
+[17.915283] (referee_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/referee_interfaces/msg/detail/set_pose__type_support.cpp.o\x1b[0m\n'}
+[17.992091] (-) TimerEvent: {}
+[18.092405] (-) TimerEvent: {}
+[18.192749] (-) TimerEvent: {}
+[18.293106] (-) TimerEvent: {}
+[18.393532] (-) TimerEvent: {}
+[18.437303] (referee_interfaces) StdoutLine: {'line': b'[ 24%] \x1b[32m\x1b[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[18.493656] (-) TimerEvent: {}
+[18.530146] (referee_interfaces) StdoutLine: {'line': b'[ 24%] Built target referee_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[18.593795] (-) TimerEvent: {}
+[18.695023] (-) TimerEvent: {}
+[18.795336] (-) TimerEvent: {}
+[18.877381] (referee_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[18.878071] (referee_interfaces) StdoutLine: {'line': b'creating referee_interfaces.egg-info\n'}
+[18.878327] (referee_interfaces) StdoutLine: {'line': b'writing referee_interfaces.egg-info/PKG-INFO\n'}
+[18.878555] (referee_interfaces) StdoutLine: {'line': b'writing dependency_links to referee_interfaces.egg-info/dependency_links.txt\n'}
+[18.880021] (referee_interfaces) StdoutLine: {'line': b'writing top-level names to referee_interfaces.egg-info/top_level.txt\n'}
+[18.880394] (referee_interfaces) StdoutLine: {'line': b"writing manifest file 'referee_interfaces.egg-info/SOURCES.txt'\n"}
+[18.883375] (referee_interfaces) StdoutLine: {'line': b"reading manifest file 'referee_interfaces.egg-info/SOURCES.txt'\n"}
+[18.883923] (referee_interfaces) StdoutLine: {'line': b"writing manifest file 'referee_interfaces.egg-info/SOURCES.txt'\n"}
+[18.895724] (-) TimerEvent: {}
+[18.934785] (referee_interfaces) StdoutLine: {'line': b'[ 24%] Built target ament_cmake_python_build_referee_interfaces_egg\n'}
+[18.952056] (referee_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[18.995825] (-) TimerEvent: {}
+[19.096126] (-) TimerEvent: {}
+[19.196421] (-) TimerEvent: {}
+[19.296710] (-) TimerEvent: {}
+[19.396992] (-) TimerEvent: {}
+[19.497315] (-) TimerEvent: {}
+[19.597879] (-) TimerEvent: {}
+[19.698119] (-) TimerEvent: {}
+[19.798388] (-) TimerEvent: {}
+[19.898659] (-) TimerEvent: {}
+[19.998996] (-) TimerEvent: {}
+[20.099267] (-) TimerEvent: {}
+[20.119380] (referee_interfaces) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/basic_hp__type_support.cpp.o\x1b[0m\n'}
+[20.199380] (-) TimerEvent: {}
+[20.299777] (-) TimerEvent: {}
+[20.400044] (-) TimerEvent: {}
+[20.476342] (referee_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/enemy_status__type_support.cpp.o\x1b[0m\n'}
+[20.500195] (-) TimerEvent: {}
+[20.600671] (-) TimerEvent: {}
+[20.700981] (-) TimerEvent: {}
+[20.801278] (-) TimerEvent: {}
+[20.815140] (referee_interfaces) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/ally_bot__type_support.cpp.o\x1b[0m\n'}
+[20.901496] (-) TimerEvent: {}
+[21.003507] (-) TimerEvent: {}
+[21.106881] (-) TimerEvent: {}
+[21.207617] (-) TimerEvent: {}
+[21.296361] (referee_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/game_status__type_support.cpp.o\x1b[0m\n'}
+[21.307782] (-) TimerEvent: {}
+[21.408482] (-) TimerEvent: {}
+[21.508888] (-) TimerEvent: {}
+[21.609750] (-) TimerEvent: {}
+[21.652300] (referee_interfaces) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/rfid__type_support.cpp.o\x1b[0m\n'}
+[21.709889] (-) TimerEvent: {}
+[21.810175] (-) TimerEvent: {}
+[21.910496] (-) TimerEvent: {}
+[21.996278] (referee_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/operating_mode__type_support.cpp.o\x1b[0m\n'}
+[22.010602] (-) TimerEvent: {}
+[22.110877] (-) TimerEvent: {}
+[22.211229] (-) TimerEvent: {}
+[22.311575] (-) TimerEvent: {}
+[22.365930] (referee_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/set_pose__type_support.cpp.o\x1b[0m\n'}
+[22.411702] (-) TimerEvent: {}
+[22.511969] (-) TimerEvent: {}
+[22.612300] (-) TimerEvent: {}
+[22.698900] (referee_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/referee_interfaces/msg/buff__type_support.cpp.o\x1b[0m\n'}
+[22.712414] (-) TimerEvent: {}
+[22.812787] (-) TimerEvent: {}
+[22.913167] (-) TimerEvent: {}
+[23.013443] (-) TimerEvent: {}
+[23.059827] (referee_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32m\x1b[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[23.113582] (-) TimerEvent: {}
+[23.118255] (referee_interfaces) StdoutLine: {'line': b'[ 35%] Built target referee_interfaces__rosidl_typesupport_cpp\n'}
+[23.135196] (referee_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[23.213676] (-) TimerEvent: {}
+[23.313987] (-) TimerEvent: {}
+[23.414271] (-) TimerEvent: {}
+[23.514554] (-) TimerEvent: {}
+[23.614861] (-) TimerEvent: {}
+[23.715134] (-) TimerEvent: {}
+[23.815411] (-) TimerEvent: {}
+[23.915720] (-) TimerEvent: {}
+[24.016013] (-) TimerEvent: {}
+[24.116295] (-) TimerEvent: {}
+[24.216606] (-) TimerEvent: {}
+[24.316874] (-) TimerEvent: {}
+[24.417144] (-) TimerEvent: {}
+[24.517455] (-) TimerEvent: {}
+[24.617816] (-) TimerEvent: {}
+[24.718909] (-) TimerEvent: {}
+[24.819261] (-) TimerEvent: {}
+[24.919601] (-) TimerEvent: {}
+[25.019953] (-) TimerEvent: {}
+[25.120261] (-) TimerEvent: {}
+[25.151715] (referee_interfaces) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/basic_hp__functions.c.o\x1b[0m\n'}
+[25.212488] (referee_interfaces) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/ally_bot__functions.c.o\x1b[0m\n'}
+[25.220360] (-) TimerEvent: {}
+[25.279945] (referee_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/game_status__functions.c.o\x1b[0m\n'}
+[25.320500] (-) TimerEvent: {}
+[25.362560] (referee_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/rfid__functions.c.o\x1b[0m\n'}
+[25.420642] (-) TimerEvent: {}
+[25.460255] (referee_interfaces) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/operating_mode__functions.c.o\x1b[0m\n'}
+[25.520757] (-) TimerEvent: {}
+[25.540415] (referee_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/set_pose__functions.c.o\x1b[0m\n'}
+[25.604342] (referee_interfaces) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/enemy_status__functions.c.o\x1b[0m\n'}
+[25.620983] (-) TimerEvent: {}
+[25.673065] (referee_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_c.dir/rosidl_generator_c/referee_interfaces/msg/detail/buff__functions.c.o\x1b[0m\n'}
+[25.721106] (-) TimerEvent: {}
+[25.733270] (referee_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32m\x1b[1mLinking C shared library libreferee_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[25.788945] (referee_interfaces) StdoutLine: {'line': b'[ 47%] Built target referee_interfaces__rosidl_generator_c\n'}
+[25.806918] (referee_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[25.821325] (-) TimerEvent: {}
+[25.922144] (-) TimerEvent: {}
+[26.023399] (-) TimerEvent: {}
+[26.124947] (-) TimerEvent: {}
+[26.225697] (-) TimerEvent: {}
+[26.329213] (-) TimerEvent: {}
+[26.429809] (-) TimerEvent: {}
+[26.531517] (-) TimerEvent: {}
+[26.631839] (-) TimerEvent: {}
+[26.732236] (-) TimerEvent: {}
+[26.832532] (-) TimerEvent: {}
+[26.932831] (-) TimerEvent: {}
+[27.033072] (-) TimerEvent: {}
+[27.133372] (-) TimerEvent: {}
+[27.233656] (-) TimerEvent: {}
+[27.333860] (-) TimerEvent: {}
+[27.434172] (-) TimerEvent: {}
+[27.534456] (-) TimerEvent: {}
+[27.535277] (referee_interfaces) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/basic_hp__type_support_c.cpp.o\x1b[0m\n'}
+[27.634578] (-) TimerEvent: {}
+[27.734898] (-) TimerEvent: {}
+[27.835175] (-) TimerEvent: {}
+[27.935531] (-) TimerEvent: {}
+[27.975606] (referee_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/buff__type_support_c.cpp.o\x1b[0m\n'}
+[28.035661] (-) TimerEvent: {}
+[28.136054] (-) TimerEvent: {}
+[28.236374] (-) TimerEvent: {}
+[28.336714] (-) TimerEvent: {}
+[28.424810] (referee_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/enemy_status__type_support_c.cpp.o\x1b[0m\n'}
+[28.436832] (-) TimerEvent: {}
+[28.537389] (-) TimerEvent: {}
+[28.638688] (-) TimerEvent: {}
+[28.739246] (-) TimerEvent: {}
+[28.839749] (-) TimerEvent: {}
+[28.876432] (referee_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/ally_bot__type_support_c.cpp.o\x1b[0m\n'}
+[28.939854] (-) TimerEvent: {}
+[29.040161] (-) TimerEvent: {}
+[29.140465] (-) TimerEvent: {}
+[29.241199] (-) TimerEvent: {}
+[29.317210] (referee_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/game_status__type_support_c.cpp.o\x1b[0m\n'}
+[29.341285] (-) TimerEvent: {}
+[29.441965] (-) TimerEvent: {}
+[29.542345] (-) TimerEvent: {}
+[29.642680] (-) TimerEvent: {}
+[29.744123] (-) TimerEvent: {}
+[29.800284] (referee_interfaces) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/rfid__type_support_c.cpp.o\x1b[0m\n'}
+[29.844229] (-) TimerEvent: {}
+[29.945877] (-) TimerEvent: {}
+[30.046231] (-) TimerEvent: {}
+[30.146633] (-) TimerEvent: {}
+[30.248017] (-) TimerEvent: {}
+[30.348372] (-) TimerEvent: {}
+[30.380852] (referee_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/operating_mode__type_support_c.cpp.o\x1b[0m\n'}
+[30.448479] (-) TimerEvent: {}
+[30.548816] (-) TimerEvent: {}
+[30.649188] (-) TimerEvent: {}
+[30.753621] (-) TimerEvent: {}
+[30.857573] (-) TimerEvent: {}
+[30.958087] (-) TimerEvent: {}
+[31.061889] (-) TimerEvent: {}
+[31.130148] (referee_interfaces) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/referee_interfaces/msg/detail/set_pose__type_support_c.cpp.o\x1b[0m\n'}
+[31.162005] (-) TimerEvent: {}
+[31.262374] (-) TimerEvent: {}
+[31.362699] (-) TimerEvent: {}
+[31.463030] (-) TimerEvent: {}
+[31.563380] (-) TimerEvent: {}
+[31.597480] (referee_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[31.663482] (-) TimerEvent: {}
+[31.709344] (referee_interfaces) StdoutLine: {'line': b'[ 58%] Built target referee_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[31.728100] (referee_interfaces) StdoutLine: {'line': b'[ 59%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[31.763599] (-) TimerEvent: {}
+[31.863852] (-) TimerEvent: {}
+[31.964135] (-) TimerEvent: {}
+[32.064442] (-) TimerEvent: {}
+[32.164744] (-) TimerEvent: {}
+[32.265068] (-) TimerEvent: {}
+[32.365342] (-) TimerEvent: {}
+[32.465630] (-) TimerEvent: {}
+[32.565939] (-) TimerEvent: {}
+[32.666230] (-) TimerEvent: {}
+[32.766516] (-) TimerEvent: {}
+[32.866859] (-) TimerEvent: {}
+[32.950595] (referee_interfaces) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/basic_hp__type_support.cpp.o\x1b[0m\n'}
+[32.966972] (-) TimerEvent: {}
+[32.998545] (referee_interfaces) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/enemy_status__type_support.cpp.o\x1b[0m\n'}
+[33.044737] (referee_interfaces) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/ally_bot__type_support.cpp.o\x1b[0m\n'}
+[33.067100] (-) TimerEvent: {}
+[33.103081] (referee_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/game_status__type_support.cpp.o\x1b[0m\n'}
+[33.150268] (referee_interfaces) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/rfid__type_support.cpp.o\x1b[0m\n'}
+[33.167226] (-) TimerEvent: {}
+[33.196639] (referee_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/operating_mode__type_support.cpp.o\x1b[0m\n'}
+[33.240455] (referee_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/set_pose__type_support.cpp.o\x1b[0m\n'}
+[33.267352] (-) TimerEvent: {}
+[33.284161] (referee_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/referee_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/referee_interfaces/msg/buff__type_support.cpp.o\x1b[0m\n'}
+[33.332520] (referee_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libreferee_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[33.367476] (-) TimerEvent: {}
+[33.414325] (referee_interfaces) StdoutLine: {'line': b'[ 70%] Built target referee_interfaces__rosidl_typesupport_c\n'}
+[33.431092] (referee_interfaces) StdoutLine: {'line': b'[ 71%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[33.467583] (-) TimerEvent: {}
+[33.567873] (-) TimerEvent: {}
+[33.668259] (-) TimerEvent: {}
+[33.768564] (-) TimerEvent: {}
+[33.868846] (-) TimerEvent: {}
+[33.969086] (-) TimerEvent: {}
+[34.069369] (-) TimerEvent: {}
+[34.169721] (-) TimerEvent: {}
+[34.269977] (-) TimerEvent: {}
+[34.370243] (-) TimerEvent: {}
+[34.470558] (-) TimerEvent: {}
+[34.570845] (-) TimerEvent: {}
+[34.671064] (-) TimerEvent: {}
+[34.771397] (-) TimerEvent: {}
+[34.871710] (-) TimerEvent: {}
+[34.915014] (referee_interfaces) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/basic_hp__type_support.c.o\x1b[0m\n'}
+[34.971816] (referee_interfaces) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/ally_bot__type_support.c.o\x1b[0m\n'}
+[34.972056] (-) TimerEvent: {}
+[35.038663] (referee_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/game_status__type_support.c.o\x1b[0m\n'}
+[35.072358] (-) TimerEvent: {}
+[35.092510] (referee_interfaces) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/rfid__type_support.c.o\x1b[0m\n'}
+[35.154954] (referee_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/operating_mode__type_support.c.o\x1b[0m\n'}
+[35.173934] (-) TimerEvent: {}
+[35.211385] (referee_interfaces) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/set_pose__type_support.c.o\x1b[0m\n'}
+[35.271024] (referee_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/enemy_status__type_support.c.o\x1b[0m\n'}
+[35.274517] (-) TimerEvent: {}
+[35.363851] (referee_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/referee_interfaces/msg/detail/buff__type_support.c.o\x1b[0m\n'}
+[35.375149] (-) TimerEvent: {}
+[35.464866] (referee_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking C shared library libreferee_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[35.477114] (-) TimerEvent: {}
+[35.569387] (referee_interfaces) StdoutLine: {'line': b'[ 81%] Built target referee_interfaces__rosidl_typesupport_introspection_c\n'}
+[35.577190] (-) TimerEvent: {}
+[35.606301] (referee_interfaces) StdoutLine: {'line': b'[ 81%] Built target referee_interfaces\n'}
+[35.639939] (referee_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[35.677292] (-) TimerEvent: {}
+[35.777625] (-) TimerEvent: {}
+[35.877937] (-) TimerEvent: {}
+[35.978242] (-) TimerEvent: {}
+[36.078992] (-) TimerEvent: {}
+[36.180352] (-) TimerEvent: {}
+[36.282094] (-) TimerEvent: {}
+[36.383895] (-) TimerEvent: {}
+[36.484272] (-) TimerEvent: {}
+[36.584567] (-) TimerEvent: {}
+[36.684889] (-) TimerEvent: {}
+[36.785184] (-) TimerEvent: {}
+[36.885482] (-) TimerEvent: {}
+[36.985747] (-) TimerEvent: {}
+[37.086023] (-) TimerEvent: {}
+[37.186300] (-) TimerEvent: {}
+[37.286561] (-) TimerEvent: {}
+[37.386828] (-) TimerEvent: {}
+[37.487060] (-) TimerEvent: {}
+[37.587408] (-) TimerEvent: {}
+[37.687672] (-) TimerEvent: {}
+[37.787960] (-) TimerEvent: {}
+[37.888237] (-) TimerEvent: {}
+[37.988515] (-) TimerEvent: {}
+[38.088791] (-) TimerEvent: {}
+[38.189089] (-) TimerEvent: {}
+[38.289373] (-) TimerEvent: {}
+[38.389639] (-) TimerEvent: {}
+[38.452144] (referee_interfaces) StdoutLine: {'line': b'[ 82%] Built target referee_interfaces__py\n'}
+[38.478563] (referee_interfaces) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_basic_hp_s.c.o\x1b[0m\n'}
+[38.489749] (-) TimerEvent: {}
+[38.589999] (-) TimerEvent: {}
+[38.632260] (referee_interfaces) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_ally_bot_s.c.o\x1b[0m\n'}
+[38.690106] (-) TimerEvent: {}
+[38.780822] (referee_interfaces) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_game_status_s.c.o\x1b[0m\n'}
+[38.790220] (-) TimerEvent: {}
+[38.890579] (-) TimerEvent: {}
+[38.915538] (referee_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_rfid_s.c.o\x1b[0m\n'}
+[38.990696] (-) TimerEvent: {}
+[39.073056] (referee_interfaces) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_operating_mode_s.c.o\x1b[0m\n'}
+[39.090820] (-) TimerEvent: {}
+[39.191203] (-) TimerEvent: {}
+[39.210684] (referee_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_set_pose_s.c.o\x1b[0m\n'}
+[39.291445] (-) TimerEvent: {}
+[39.353609] (referee_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_enemy_status_s.c.o\x1b[0m\n'}
+[39.391508] (-) TimerEvent: {}
+[39.491888] (-) TimerEvent: {}
+[39.496202] (referee_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_generator_py.dir/rosidl_generator_py/referee_interfaces/msg/_buff_s.c.o\x1b[0m\n'}
+[39.591993] (-) TimerEvent: {}
+[39.637516] (referee_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/referee_interfaces/libreferee_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[39.692161] (-) TimerEvent: {}
+[39.699202] (referee_interfaces) StdoutLine: {'line': b'[ 93%] Built target referee_interfaces__rosidl_generator_py\n'}
+[39.731440] (referee_interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[39.792260] (-) TimerEvent: {}
+[39.892890] (-) TimerEvent: {}
+[39.894629] (referee_interfaces) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/referee_interfaces/referee_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[39.951892] (referee_interfaces) StdoutLine: {'line': b'[ 95%] Built target referee_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[39.982544] (referee_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[39.993055] (-) TimerEvent: {}
+[40.093525] (-) TimerEvent: {}
+[40.152618] (referee_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/referee_interfaces/referee_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[40.193640] (-) TimerEvent: {}
+[40.213041] (referee_interfaces) StdoutLine: {'line': b'[ 97%] Built target referee_interfaces__rosidl_typesupport_c__pyext\n'}
+[40.245511] (referee_interfaces) StdoutLine: {'line': b'[ 98%] \x1b[32mBuilding C object CMakeFiles/referee_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[40.293786] (-) TimerEvent: {}
+[40.395622] (-) TimerEvent: {}
+[40.454320] (referee_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/referee_interfaces/referee_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[40.495752] (-) TimerEvent: {}
+[40.524185] (referee_interfaces) StdoutLine: {'line': b'[100%] Built target referee_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[40.546937] (referee_interfaces) CommandEnded: {'returncode': 0}
+[40.548365] (referee_interfaces) JobProgress: {'identifier': 'referee_interfaces', 'progress': 'install'}
+[40.562931] (referee_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yelle233/rm_vision_sentry/build/referee_interfaces'], 'cwd': '/home/yelle233/rm_vision_sentry/build/referee_interfaces', 'env': OrderedDict([('G2O_ROOT', '/usr/local'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'yelle233'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/yelle233'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.99.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1209'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle233'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yelle233'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/yelle233/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/yelle233/Groot2:/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/yelle233/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle233/Groot2'), ('SESSION_MANAGER', 'local/navi-nuc:@/tmp/.ICE-unix/1209,unix/navi-nuc:/tmp/.ICE-unix/1209'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7fa6c2c2_9588_47bb_b1f3_4c18b671282c'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle233/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-76c340b7b013c85a.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/yelle233/.config/Code/User/workspaceStorage/d7d1c1877a44fb484752474f41cf0ed9/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SV5PF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-0ba374031b.sock'), ('GNOME_TERMINAL_SERVICE', ':1.129'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yelle233/rm_vision_sentry/build/referee_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cb8666998ac532ce543115fa691718ca'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('MVCAM_SDK_VERSION', '4.6.1'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib')]), 'shell': False}
+[40.581179] (referee_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[40.581756] (referee_interfaces) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[40.583897] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/ament_index/resource_index/rosidl_interfaces/referee_interfaces\n'}
+[40.595893] (-) TimerEvent: {}
+[40.602554] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/ally_bot.h\n'}
+[40.618971] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/basic_hp.h\n'}
+[40.636584] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/buff.h\n'}
+[40.649494] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__functions.h\n'}
+[40.664098] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__struct.h\n'}
+[40.679564] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__type_support.h\n'}
+[40.692895] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__functions.h\n'}
+[40.695986] (-) TimerEvent: {}
+[40.707634] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__struct.h\n'}
+[40.720765] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__type_support.h\n'}
+[40.734436] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__functions.h\n'}
+[40.749047] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__struct.h\n'}
+[40.762656] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__type_support.h\n'}
+[40.775829] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__functions.h\n'}
+[40.790497] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__struct.h\n'}
+[40.796110] (-) TimerEvent: {}
+[40.807724] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__type_support.h\n'}
+[40.820073] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__functions.h\n'}
+[40.834838] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__struct.h\n'}
+[40.849013] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__type_support.h\n'}
+[40.863568] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__functions.h\n'}
+[40.880932] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__struct.h\n'}
+[40.895382] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__type_support.h\n'}
+[40.896178] (-) TimerEvent: {}
+[40.910859] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__functions.h\n'}
+[40.922131] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__struct.h\n'}
+[40.935630] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__type_support.h\n'}
+[40.949390] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__functions.h\n'}
+[40.964546] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__struct.h\n'}
+[40.978502] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__type_support.h\n'}
+[40.991336] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/enemy_status.h\n'}
+[40.996287] (-) TimerEvent: {}
+[41.004240] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/game_status.h\n'}
+[41.019184] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/operating_mode.h\n'}
+[41.035828] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rfid.h\n'}
+[41.050119] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[41.064557] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/set_pose.h\n'}
+[41.079198] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/library_path.sh\n'}
+[41.091902] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/library_path.dsv\n'}
+[41.096387] (-) TimerEvent: {}
+[41.108042] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__rosidl_typesupport_fastrtps_c.h\n'}
+[41.120986] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__rosidl_typesupport_fastrtps_c.h\n'}
+[41.137603] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__rosidl_typesupport_fastrtps_c.h\n'}
+[41.152306] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__rosidl_typesupport_fastrtps_c.h\n'}
+[41.165727] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__rosidl_typesupport_fastrtps_c.h\n'}
+[41.183250] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__rosidl_typesupport_fastrtps_c.h\n'}
+[41.196522] (-) TimerEvent: {}
+[41.200895] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__rosidl_typesupport_fastrtps_c.h\n'}
+[41.216403] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__rosidl_typesupport_fastrtps_c.h\n'}
+[41.232345] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[41.247188] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__rosidl_typesupport_introspection_c.h\n'}
+[41.260718] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__rosidl_typesupport_introspection_c.h\n'}
+[41.272865] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__rosidl_typesupport_introspection_c.h\n'}
+[41.292716] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__rosidl_typesupport_introspection_c.h\n'}
+[41.296663] (-) TimerEvent: {}
+[41.312354] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__rosidl_typesupport_introspection_c.h\n'}
+[41.325710] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__rosidl_typesupport_introspection_c.h\n'}
+[41.339811] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__rosidl_typesupport_introspection_c.h\n'}
+[41.361586] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__rosidl_typesupport_introspection_c.h\n'}
+[41.384088] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[41.396776] (-) TimerEvent: {}
+[41.400776] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/ally_bot.hpp\n'}
+[41.418968] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/basic_hp.hpp\n'}
+[41.440415] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/buff.hpp\n'}
+[41.462463] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__builder.hpp\n'}
+[41.481689] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__struct.hpp\n'}
+[41.497044] (-) TimerEvent: {}
+[41.511934] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__traits.hpp\n'}
+[41.544445] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__type_support.hpp\n'}
+[41.567629] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__builder.hpp\n'}
+[41.584871] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__struct.hpp\n'}
+[41.597867] (-) TimerEvent: {}
+[41.603759] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__traits.hpp\n'}
+[41.632153] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__type_support.hpp\n'}
+[41.648751] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__builder.hpp\n'}
+[41.664389] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__struct.hpp\n'}
+[41.677882] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__traits.hpp\n'}
+[41.693244] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__type_support.hpp\n'}
+[41.698419] (-) TimerEvent: {}
+[41.711696] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__builder.hpp\n'}
+[41.727671] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__struct.hpp\n'}
+[41.744737] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__traits.hpp\n'}
+[41.761625] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__type_support.hpp\n'}
+[41.777221] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__builder.hpp\n'}
+[41.794006] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__struct.hpp\n'}
+[41.798519] (-) TimerEvent: {}
+[41.809699] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__traits.hpp\n'}
+[41.827190] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__type_support.hpp\n'}
+[41.844167] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__builder.hpp\n'}
+[41.860071] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__struct.hpp\n'}
+[41.876875] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__traits.hpp\n'}
+[41.890627] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__type_support.hpp\n'}
+[41.898644] (-) TimerEvent: {}
+[41.902451] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__builder.hpp\n'}
+[41.916476] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__struct.hpp\n'}
+[41.930653] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__traits.hpp\n'}
+[41.944470] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__type_support.hpp\n'}
+[41.956631] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__builder.hpp\n'}
+[41.969402] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__struct.hpp\n'}
+[41.982516] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__traits.hpp\n'}
+[41.996218] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__type_support.hpp\n'}
+[41.998752] (-) TimerEvent: {}
+[42.009595] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/enemy_status.hpp\n'}
+[42.023676] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/game_status.hpp\n'}
+[42.036643] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/operating_mode.hpp\n'}
+[42.052114] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rfid.hpp\n'}
+[42.066019] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[42.080236] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/set_pose.hpp\n'}
+[42.098985] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[42.099406] (-) TimerEvent: {}
+[42.118671] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[42.133530] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[42.148463] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[42.161773] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[42.174406] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[42.186352] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[42.199272] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[42.199436] (-) TimerEvent: {}
+[42.214338] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[42.230341] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/ally_bot__rosidl_typesupport_introspection_cpp.hpp\n'}
+[42.244755] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/basic_hp__rosidl_typesupport_introspection_cpp.hpp\n'}
+[42.257322] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/buff__rosidl_typesupport_introspection_cpp.hpp\n'}
+[42.269916] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/enemy_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[42.284020] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/game_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[42.298211] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/operating_mode__rosidl_typesupport_introspection_cpp.hpp\n'}
+[42.299522] (-) TimerEvent: {}
+[42.312578] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/rfid__rosidl_typesupport_introspection_cpp.hpp\n'}
+[42.328368] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/include/referee_interfaces/referee_interfaces/msg/detail/set_pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[42.345932] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/pythonpath.sh\n'}
+[42.359875] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/pythonpath.dsv\n'}
+[42.373936] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[42.386228] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[42.399642] (-) TimerEvent: {}
+[42.399972] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[42.414003] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[42.428402] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/__init__.py\n'}
+[42.444271] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[42.456533] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[42.469016] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/_referee_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[42.482165] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/libreferee_interfaces__rosidl_generator_py.so\n'}
+[42.496809] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/__init__.py\n'}
+[42.499747] (-) TimerEvent: {}
+[42.511463] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_ally_bot.py\n'}
+[42.525152] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_ally_bot_s.c\n'}
+[42.538069] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_basic_hp.py\n'}
+[42.551898] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_basic_hp_s.c\n'}
+[42.566005] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_buff.py\n'}
+[42.579363] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_buff_s.c\n'}
+[42.592048] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_enemy_status.py\n'}
+[42.599877] (-) TimerEvent: {}
+[42.604373] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_enemy_status_s.c\n'}
+[42.619235] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_game_status.py\n'}
+[42.631758] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_game_status_s.c\n'}
+[42.645321] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_operating_mode.py\n'}
+[42.659189] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_operating_mode_s.c\n'}
+[42.671659] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_rfid.py\n'}
+[42.685088] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_rfid_s.c\n'}
+[42.700072] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_set_pose.py\n'}
+[42.700341] (-) TimerEvent: {}
+[42.714211] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_set_pose_s.c\n'}
+[42.727663] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[42.740188] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[42.753120] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[42.768233] (referee_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[42.768496] (referee_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[42.768832] (referee_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/referee_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[42.769094] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/BasicHp.idl\n'}
+[42.783208] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/Buff.idl\n'}
+[42.797087] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/EnemyStatus.idl\n'}
+[42.800448] (-) TimerEvent: {}
+[42.818304] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/AllyBot.idl\n'}
+[42.835418] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/GameStatus.idl\n'}
+[42.849856] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/Rfid.idl\n'}
+[42.863472] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/OperatingMode.idl\n'}
+[42.876563] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/SetPose.idl\n'}
+[42.888195] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/BasicHp.msg\n'}
+[42.900572] (-) TimerEvent: {}
+[42.900995] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/Buff.msg\n'}
+[42.914895] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/EnemyStatus.msg\n'}
+[42.929017] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/AllyBot.msg\n'}
+[42.943287] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/GameStatus.msg\n'}
+[42.956107] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/Rfid.msg\n'}
+[42.969531] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/OperatingMode.msg\n'}
+[42.982887] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/msg/SetPose.msg\n'}
+[42.995467] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/ament_index/resource_index/package_run_dependencies/referee_interfaces\n'}
+[43.000674] (-) TimerEvent: {}
+[43.009139] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/ament_index/resource_index/parent_prefix_path/referee_interfaces\n'}
+[43.024452] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/ament_prefix_path.sh\n'}
+[43.041193] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/ament_prefix_path.dsv\n'}
+[43.054969] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/path.sh\n'}
+[43.069167] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/environment/path.dsv\n'}
+[43.083464] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/local_setup.bash\n'}
+[43.095929] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/local_setup.sh\n'}
+[43.100813] (-) TimerEvent: {}
+[43.109533] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/local_setup.zsh\n'}
+[43.123307] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/local_setup.dsv\n'}
+[43.137156] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/package.dsv\n'}
+[43.151714] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/ament_index/resource_index/packages/referee_interfaces\n'}
+[43.171153] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[43.189898] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[43.201013] (-) TimerEvent: {}
+[43.208149] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[43.223504] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[43.235633] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[43.250172] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[43.267333] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[43.281467] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfacesConfig.cmake\n'}
+[43.295067] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfacesConfig-version.cmake\n'}
+[43.301111] (-) TimerEvent: {}
+[43.309933] (referee_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/package.xml\n'}
+[43.324416] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_generator_c.so\n'}
+[43.324985] (referee_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_generator_c.so" to ""\n'}
+[43.325182] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[43.325673] (referee_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[43.325872] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[43.326717] (referee_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[43.326989] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_c.so\n'}
+[43.327773] (referee_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[43.327955] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[43.328494] (referee_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[43.329771] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[43.329943] (referee_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[43.330982] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_cpp.so\n'}
+[43.331922] (referee_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[43.401284] (-) TimerEvent: {}
+[43.420261] (referee_interfaces) StdoutLine: {'line': b"Listing '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces'...\n"}
+[43.420916] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/__init__.py'...\n"}
+[43.421286] (referee_interfaces) StdoutLine: {'line': b"Listing '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg'...\n"}
+[43.421371] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/__init__.py'...\n"}
+[43.421449] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_ally_bot.py'...\n"}
+[43.421509] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_basic_hp.py'...\n"}
+[43.421566] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_buff.py'...\n"}
+[43.421625] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_enemy_status.py'...\n"}
+[43.421686] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_game_status.py'...\n"}
+[43.421754] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_operating_mode.py'...\n"}
+[43.421895] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_rfid.py'...\n"}
+[43.422009] (referee_interfaces) StdoutLine: {'line': b"Compiling '/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages/referee_interfaces/msg/_set_pose.py'...\n"}
+[43.428501] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_generator_py.so\n'}
+[43.429103] (referee_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib/libreferee_interfaces__rosidl_generator_py.so" to ""\n'}
+[43.429265] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_cExport.cmake\n'}
+[43.429432] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[43.429575] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[43.429793] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[43.430088] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[43.430296] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[43.430479] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[43.430689] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[43.430929] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_cppExport.cmake\n'}
+[43.431149] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[43.431360] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[43.431578] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[43.431784] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[43.432107] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[43.432312] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/referee_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[43.432539] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_pyExport.cmake\n'}
+[43.432723] (referee_interfaces) StdoutLine: {'line': b'-- Installing: /home/yelle233/rm_vision_sentry/install/referee_interfaces/share/referee_interfaces/cmake/export_referee_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[43.437919] (referee_interfaces) CommandEnded: {'returncode': 0}
+[43.479355] (referee_interfaces) JobEnded: {'identifier': 'referee_interfaces', 'rc': 0}
+[43.481749] (-) EventReactorShutdown: {}

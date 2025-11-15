@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/ally_bot__type_support.cpp.o"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/ally_bot__type_support.cpp.o.d"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/basic_hp__type_support.cpp.o"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/basic_hp__type_support.cpp.o.d"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/buff__type_support.cpp.o"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/buff__type_support.cpp.o.d"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/enemy_status__type_support.cpp.o"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/enemy_status__type_support.cpp.o.d"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/game_status__type_support.cpp.o"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/game_status__type_support.cpp.o.d"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/operating_mode__type_support.cpp.o"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/operating_mode__type_support.cpp.o.d"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/rfid__type_support.cpp.o"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/rfid__type_support.cpp.o.d"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/set_pose__type_support.cpp.o"
+  "CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/set_pose__type_support.cpp.o.d"
+  "libreferee_interfaces__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libreferee_interfaces__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/ally_bot__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/basic_hp__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/buff__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/ally_bot__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/basic_hp__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/buff__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/enemy_status__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/game_status__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/operating_mode__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/rfid__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/dds_fastrtps/set_pose__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/enemy_status__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/game_status__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/operating_mode__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/rfid__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/referee_interfaces/msg/detail/set_pose__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/referee_interfaces__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

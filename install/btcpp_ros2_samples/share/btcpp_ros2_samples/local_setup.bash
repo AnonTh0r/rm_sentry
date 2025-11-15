@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/build/btcpp_ros2_samples/ament_cmake_environment_hooks/local_setup.bash

@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/rm_auto_aim/auto_aim_interfaces/msg/DebugLights.msg

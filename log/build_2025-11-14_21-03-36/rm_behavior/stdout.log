@@ -1,0 +1,17 @@
+[35m[1mConsolidate compiler generated dependencies of target rm_behavior_server[0m
+[  7%] Built target rm_behavior_server
+[35m[1mConsolidate compiler generated dependencies of target rm_behavior_client[0m
+[ 14%] Built target rm_behavior_client
+[35m[1mConsolidate compiler generated dependencies of target action_client[0m
+[ 21%] Built target action_client
+[35m[1mConsolidate compiler generated dependencies of target home_check[0m
+[ 28%] Built target home_check
+[35m[1mConsolidate compiler generated dependencies of target rfid_check[0m
+[ 35%] Built target rfid_check
+[35m[1mConsolidate compiler generated dependencies of target status_check[0m
+[ 42%] Built target status_check
+[35m[1mConsolidate compiler generated dependencies of target game_status_check[0m
+[ 50%] Built target game_status_check
+[35m[1mConsolidate compiler generated dependencies of target enemy_detected[0m
+[ 57%] Built target enemy_detected
+[ 60%] [32mBuilding CXX object CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o[0m

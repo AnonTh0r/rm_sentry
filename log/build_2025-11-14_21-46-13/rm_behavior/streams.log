@@ -1,0 +1,89 @@
+[0.034s] Invoking command in '/home/yelle233/rm_vision_sentry/build/rm_behavior': CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/rm_behavior -- -j4 -l4
+[0.146s] [  7%] Built target rm_behavior_server
+[0.202s] [ 14%] Built target rm_behavior_client
+[0.257s] [ 21%] Built target action_client
+[0.319s] [ 28%] Built target home_check
+[0.365s] [ 35%] Built target rfid_check
+[0.413s] [ 42%] Built target status_check
+[0.459s] [ 50%] Built target game_status_check
+[0.509s] [ 57%] Built target enemy_detected
+[0.534s] [35m[1mConsolidate compiler generated dependencies of target set_operating_mode[0m
+[0.573s] [ 60%] [32mBuilding CXX object CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o[0m
+[8.206s] [ 64%] [32m[1mLinking CXX shared library libset_operating_mode.so[0m
+[8.989s] [ 64%] Built target set_operating_mode
+[9.023s] [ 67%] [32mBuilding CXX object CMakeFiles/set_pose.dir/src/plugins/condition/set_pose.cpp.o[0m
+[12.940s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior::SetPoseCondition::tick()[m[K’:
+[12.940s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:61:5:[m[K [01;31m[Kerror: [m[Kdeclaration of ‘[01m[Kauto current_pose[m[K’ has no initializer
+[12.940s]    61 |     [01;31m[Kauto[m[K current_pose;
+[12.940s]       |     [01;31m[K^~~~[m[K
+[12.940s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:63:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KPATROL_POSE[m[K’
+[12.941s]    63 |     if(target_pose==setpose.[01;31m[KPATROL_POSE[m[K){
+[12.941s]       |                             [01;31m[K^~~~~~~~~~~[m[K
+[12.941s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:64:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KPATROL_POSE[m[K’
+[12.941s]    64 |         current_pose=setpose.[01;31m[KPATROL_POSE[m[K;
+[12.941s]       |                              [01;31m[K^~~~~~~~~~~[m[K
+[12.942s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[12.942s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[12.942s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[12.942s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[12.942s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[12.942s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[12.943s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[12.943s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[12.943s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[12.943s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[12.943s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_pose.hpp:30[m[K,
+[12.943s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:1[m[K:
+[12.943s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:[m[K In lambda function:
+[12.943s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:35:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before string constant
+[12.943s]    71 |         RCLCPP_INFO(this->logger_ [01;31m[K"移动姿态持续超180s!"[m[K);
+[12.943s]       |                                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[12.944s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[12.944s]    71 |         [01;36m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+[12.944s]       |         [01;36m[K^~~~~~~~~~~[m[K
+[12.944s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[12.944s]    71 |         [01;31m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+[12.944s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[12.945s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[12.945s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[12.945s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[12.945s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[12.945s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[12.945s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[12.946s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[12.946s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[12.947s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[12.947s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[12.947s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[12.947s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_pose.hpp:30[m[K,
+[12.947s]                  from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:1[m[K:
+[12.947s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:35:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before string constant
+[12.947s]    71 |         RCLCPP_INFO(this->logger_ [01;31m[K"移动姿态持续超180s!"[m[K);
+[12.947s]       |                                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[12.947s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[12.947s]    71 |         [01;36m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+[12.948s]       |         [01;36m[K^~~~~~~~~~~[m[K
+[12.948s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K}[m[K’ token
+[12.948s]    71 |         [01;31m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+[12.948s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[12.948s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K}[m[K’ token
+[12.948s]    71 |         [01;31m[KRCLCPP_INFO[m[K(this->logger_ "移动姿态持续超180s!");
+[12.948s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[12.948s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:71:9:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+[12.948s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior::SetPoseCondition::tick()[m[K’:
+[12.949s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:81:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KATTACK_POSE[m[K’
+[12.949s]    81 |     if(target_pose==setpose.[01;31m[KATTACK_POSE[m[K){
+[12.949s]       |                             [01;31m[K^~~~~~~~~~~[m[K
+[12.949s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:82:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KATTACK_POSE[m[K’
+[12.949s]    82 |         current_pose=setpose.[01;31m[KATTACK_POSE[m[K;
+[12.949s]       |                              [01;31m[K^~~~~~~~~~~[m[K
+[12.949s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:99:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KDEFENCE_POSE[m[K’
+[12.949s]    99 |     if(target_pose==setpose.[01;31m[KDEFENCE_POSE[m[K){
+[12.949s]       |                             [01;31m[K^~~~~~~~~~~~[m[K
+[12.949s] [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_pose.cpp:100:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SetPose = struct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct referee_interfaces::msg::SetPose_<std::allocator<void> >[m[K’} has no member named ‘[01m[KDEFENCE_POSE[m[K’
+[12.950s]   100 |         current_pose=setpose.[01;31m[KDEFENCE_POSE[m[K;
+[12.950s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[15.222s] gmake[2]: *** [CMakeFiles/set_pose.dir/build.make:76：CMakeFiles/set_pose.dir/src/plugins/condition/set_pose.cpp.o] 错误 1
+[15.223s] gmake[1]: *** [CMakeFiles/Makefile2:418：CMakeFiles/set_pose.dir/all] 错误 2
+[15.223s] gmake: *** [Makefile:146：all] 错误 2
+[15.227s] Invoked command in '/home/yelle233/rm_vision_sentry/build/rm_behavior' returned '2': CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder:/home/yelle233/rm_vision_sentry/install/rm_vision_bringup:/home/yelle233/rm_vision_sentry/install/rm_serial_driver:/home/yelle233/rm_vision_sentry/install/rm_description:/home/yelle233/rm_vision_sentry/install/rm_behavior:/home/yelle233/rm_vision_sentry/install/rm_auto_aim:/home/yelle233/rm_vision_sentry/install/hik_camera:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_samples:/home/yelle233/rm_vision_sentry/install/armor_tracker:/home/yelle233/rm_vision_sentry/install/armor_executor:/home/yelle233/rm_vision_sentry/install/armor_detector:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/home/yelle233/rm_vision_sentry/install/rosbag2_composable_recorder/lib:/home/yelle233/rm_vision_sentry/install/rm_serial_driver/lib:/home/yelle233/rm_vision_sentry/install/rm_behavior/lib:/home/yelle233/rm_vision_sentry/install/hik_camera/lib:/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/armor_tracker/lib:/home/yelle233/rm_vision_sentry/install/armor_executor/lib:/home/yelle233/rm_vision_sentry/install/armor_detector/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/rm_behavior -- -j4 -l4

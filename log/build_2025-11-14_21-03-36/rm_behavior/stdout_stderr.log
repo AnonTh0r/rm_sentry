@@ -1,0 +1,94 @@
+[35m[1mConsolidate compiler generated dependencies of target rm_behavior_server[0m
+[  7%] Built target rm_behavior_server
+[35m[1mConsolidate compiler generated dependencies of target rm_behavior_client[0m
+[ 14%] Built target rm_behavior_client
+[35m[1mConsolidate compiler generated dependencies of target action_client[0m
+[ 21%] Built target action_client
+[35m[1mConsolidate compiler generated dependencies of target home_check[0m
+[ 28%] Built target home_check
+[35m[1mConsolidate compiler generated dependencies of target rfid_check[0m
+[ 35%] Built target rfid_check
+[35m[1mConsolidate compiler generated dependencies of target status_check[0m
+[ 42%] Built target status_check
+[35m[1mConsolidate compiler generated dependencies of target game_status_check[0m
+[ 50%] Built target game_status_check
+[35m[1mConsolidate compiler generated dependencies of target enemy_detected[0m
+[ 57%] Built target enemy_detected
+[ 60%] [32mBuilding CXX object CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o[0m
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:[m[K In static member function ‘[01m[Kstatic BT::PortsList rm_behavior::SetOperatingModeCondition::providedPorts()[m[K’:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:11:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kuint8[m[K’ was not declared in this scope; did you mean ‘[01m[Kuint[m[K’?
+   11 |         BT::InputPort<[01;31m[Kuint8[m[K>("target_mode"),
+      |                       [01;31m[K^~~~~[m[K
+      |                       [32m[Kuint[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:11:29:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KInputPort<<expression error> >(const char [12])[m[K’
+   11 |         [01;31m[KBT::InputPort<uint8>("target_mode")[m[K,
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:21[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/control_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/controls/parallel_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/behavior_tree.h:16[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp:4[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:472:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> std::pair<std::__cxx11::basic_string<char>, BT::PortInfo> BT::InputPort(BT::StringView, BT::StringView)[m[K’
+  472 | [01;36m[KInputPort[m[K(StringView name, StringView description = {})
+      | [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:472:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:11:29:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   11 |         [01;31m[KBT::InputPort<uint8>("target_mode")[m[K,
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:21[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/control_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/controls/parallel_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/behavior_tree.h:16[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp:4[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:542:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T, class DefaultT> std::pair<std::__cxx11::basic_string<char>, BT::PortInfo> BT::InputPort(BT::StringView, const DefaultT&, BT::StringView)[m[K’
+  542 | [01;36m[KInputPort[m[K(StringView name, const DefaultT& default_value, StringView description)
+      | [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:542:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:11:29:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   11 |         [01;31m[KBT::InputPort<uint8>("target_mode")[m[K,
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:13:5:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[K{<expression error>}[m[K’ from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[KBT::PortsList[m[K’ {aka ‘[01m[Kstd::unordered_map<std::__cxx11::basic_string<char>, BT::PortInfo>[m[K’}
+   13 |     [01;31m[K}[m[K;
+      |     [01;31m[K^[m[K
+      |     [01;31m[K|[m[K
+      |     [01;31m[K<brace-enclosed initializer list>[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior::SetOperatingModeCondition::tick()[m[K’:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:17:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kuint8[m[K’ was not declared in this scope; did you mean ‘[01m[Kuint[m[K’?
+   17 |     auto mode = getInput<[01;31m[Kuint8[m[K>("target_mode");
+      |                          [01;31m[K^~~~~[m[K
+      |                          [32m[Kuint[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:17:32:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krm_behavior::SetOperatingModeCondition::getInput<<expression error> >(const char [12])[m[K’
+   17 |     auto mode = [01;31m[KgetInput<uint8>("target_mode")[m[K;
+      |                 [01;31m[K~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/control_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/controls/parallel_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/behavior_tree.h:16[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp:4[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:560:15:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::Result BT::TreeNode::getInput(const string&, T&) const[m[K’
+  560 | inline Result [01;36m[KTreeNode[m[K::getInput(const std::string& key, T& destination) const
+      |               [01;36m[K^~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:560:15:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:17:32:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   17 |     auto mode = [01;31m[KgetInput<uint8>("target_mode")[m[K;
+      |                 [01;31m[K~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/control_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/controls/parallel_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/behavior_tree.h:16[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp:4[m[K,
+                 from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:270:29:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::Expected<T> BT::TreeNode::getInput(const string&) const[m[K’
+  270 |   [[nodiscard]] Expected<T> [01;36m[KgetInput[m[K(const std::string& key) const
+      |                             [01;36m[K^~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:270:29:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:17:32:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   17 |     auto mode = [01;31m[KgetInput<uint8>("target_mode")[m[K;
+      |                 [01;31m[K~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:18:45:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_mode[m[K’ was not declared in this scope
+   18 |     config().blackboard->set("target_mode", [01;31m[Ktarget_mode[m[K);
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/set_operating_mode.dir/build.make:76：CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:386：CMakeFiles/set_operating_mode.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

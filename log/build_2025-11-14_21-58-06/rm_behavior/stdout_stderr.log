@@ -1,0 +1,93 @@
+[  7%] Built target rm_behavior_server
+[ 14%] Built target rm_behavior_client
+[ 21%] Built target action_client
+[ 28%] Built target home_check
+[ 35%] Built target rfid_check
+[ 42%] Built target status_check
+[ 50%] Built target game_status_check
+[ 57%] Built target enemy_detected
+[ 64%] Built target set_operating_mode
+[ 71%] Built target set_pose
+[ 78%] Built target attack_pose
+[ 85%] Built target allybot
+[35m[1mConsolidate compiler generated dependencies of target nav2goal[0m
+[ 89%] [32mBuilding CXX object CMakeFiles/nav2goal.dir/src/plugins/action/nav2goal.cpp.o[0m
+[ 92%] [32m[1mLinking CXX shared library libnav2goal.so[0m
+[ 92%] Built target nav2goal
+[ 96%] [32mBuilding CXX object CMakeFiles/topic_nav2goal.dir/src/plugins/action/topic_nav2goal.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library libtopic_nav2goal.so[0m
+[100%] Built target topic_nav2goal
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/rm_behavior/rm_behavior_client
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libhome_check.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/librfid_check.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libstatus_check.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libgame_status_check.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libenemy_detected.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libset_operating_mode.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libset_pose.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libattack_pose.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/liballybot.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libnav2goal.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libtopic_nav2goal.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/custom_types.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/allybot.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/attack_pose.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/nav2goal.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/send_goal.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/topic_nav2goal.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/tracker_pose.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/buff.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/enemy_detected.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/game_status_check.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/home_check.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/rfid_check.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/set_pose.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/status_check.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/rm_behavior_client.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/rm_behavior_server.hpp
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/library_path.sh
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/library_path.dsv
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libaction_client.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libhome_check.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/librfid_check.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libstatus_check.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libgame_status_check.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libenemy_detected.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libset_operating_mode.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libset_pose.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libattack_pose.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/liballybot.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libnav2goal.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libtopic_nav2goal.so
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/rm_behavior/rm_behavior_server
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/111.md
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/233.xml
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/base_behavior.xml
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/herofollow.xml
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/mode_n_pose.xml
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/models.xml
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/rm_behavior.xml
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/launch/rm_behavior_launch.py
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/params/rm_behavior.yaml
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/package_run_dependencies/rm_behavior
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/parent_prefix_path/rm_behavior
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/ament_prefix_path.sh
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/ament_prefix_path.dsv
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/path.sh
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/path.dsv
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.bash
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.sh
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.zsh
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.dsv
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.dsv
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/packages/rm_behavior
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/rclcpp_components/rm_behavior
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/rm_behaviorConfig.cmake
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/rm_behaviorConfig-version.cmake
+-- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.xml

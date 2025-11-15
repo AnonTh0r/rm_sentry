@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/build/rm_vision_bringup/ament_cmake_environment_hooks/local_setup.sh

@@ -1,0 +1,1 @@
+/home/yelle233/rm_vision_sentry/build/auto_aim_interfaces/rosidl_cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake

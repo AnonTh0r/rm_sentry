@@ -1,0 +1,17 @@
+[  7%] Built target rm_behavior_server
+[ 14%] Built target rm_behavior_client
+[ 21%] Built target action_client
+[ 28%] Built target home_check
+[ 35%] Built target rfid_check
+[ 42%] Built target status_check
+[ 50%] Built target game_status_check
+[ 57%] Built target enemy_detected
+[ 64%] Built target set_operating_mode
+[35m[1mConsolidate compiler generated dependencies of target set_pose[0m
+[ 71%] Built target set_pose
+[35m[1mConsolidate compiler generated dependencies of target attack_pose[0m
+[ 78%] Built target attack_pose
+[35m[1mConsolidate compiler generated dependencies of target allybot[0m
+[ 85%] Built target allybot
+[35m[1mConsolidate compiler generated dependencies of target nav2goal[0m
+[ 89%] [32mBuilding CXX object CMakeFiles/nav2goal.dir/src/plugins/action/nav2goal.cpp.o[0m

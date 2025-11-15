@@ -1,0 +1,10 @@
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/action/nav2goal.cpp:21:1:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Krm_behavior::Nav2GoalAction::Nav2GoalAction(const string&, const BT::NodeConfig&, const BT::RosNodeParams&)[m[K’
+   21 | [01;31m[KNav2GoalAction[m[K::Nav2GoalAction(const std::string &name,
+      | [01;31m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/action/nav2goal.cpp:16[m[K:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/include/rm_behavior/plugins/action/nav2goal.hpp:32:3:[m[K [01;36m[Knote: [m[K‘[01m[Krm_behavior::Nav2GoalAction::Nav2GoalAction(const string&, const BT::NodeConfig&, const BT::RosNodeParams&)[m[K’ previously defined here
+   32 |   [01;36m[KNav2GoalAction[m[K(const std::string &name, const BT::NodeConfig &conf,
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/nav2goal.dir/build.make:76：CMakeFiles/nav2goal.dir/src/plugins/action/nav2goal.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:520：CMakeFiles/nav2goal.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,15 @@
+{
+  "package_name": "referee_interfaces",
+  "output_dir": "/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_typesupport_c/referee_interfaces",
+  "template_dir": "/opt/ros/humble/share/rosidl_typesupport_c/resource",
+  "idl_tuples": [
+    "/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_adapter/referee_interfaces:msg/BasicHp.idl",
+    "/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_adapter/referee_interfaces:msg/Buff.idl",
+    "/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_adapter/referee_interfaces:msg/EnemyStatus.idl",
+    "/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_adapter/referee_interfaces:msg/AllyBot.idl",
+    "/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_adapter/referee_interfaces:msg/GameStatus.idl",
+    "/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_adapter/referee_interfaces:msg/Rfid.idl",
+    "/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_adapter/referee_interfaces:msg/OperatingMode.idl",
+    "/home/yelle233/rm_vision_sentry/build/referee_interfaces/rosidl_adapter/referee_interfaces:msg/SetPose.idl"
+  ],
+  "ros_interface_dependencies": [

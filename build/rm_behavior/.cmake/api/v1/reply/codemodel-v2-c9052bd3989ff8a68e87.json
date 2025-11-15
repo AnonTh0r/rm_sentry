@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-e4a24e5a40444aeee792.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rm_behavior",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "action_client::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_client-05315478364bc8077c78.json",
+					"name" : "action_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "allybot::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-allybot-1ef4d4b85fe9e1a730c7.json",
+					"name" : "allybot",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "attack_pose::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-attack_pose-ff90137b4fcc9a0fbda9.json",
+					"name" : "attack_pose",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "enemy_detected::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-enemy_detected-01046fed8cc0579e0d0a.json",
+					"name" : "enemy_detected",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "game_status_check::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-game_status_check-69e092a9e169082d4f1a.json",
+					"name" : "game_status_check",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "home_check::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-home_check-6383b9bd7b4e08cec3db.json",
+					"name" : "home_check",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nav2goal::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav2goal-65cb1c321d79a5ce413c.json",
+					"name" : "nav2goal",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rfid_check::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rfid_check-4db77734eb8e04bb31b8.json",
+					"name" : "rfid_check",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rm_behavior_client::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rm_behavior_client-71631c24262f9eb1331b.json",
+					"name" : "rm_behavior_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rm_behavior_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rm_behavior_server-f020450f4665e0956b5f.json",
+					"name" : "rm_behavior_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rm_behavior_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rm_behavior_uninstall-f18ec6a2d102821c96fa.json",
+					"name" : "rm_behavior_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "set_operating_mode::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-set_operating_mode-0180e879f830c8446f45.json",
+					"name" : "set_operating_mode",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "set_pose::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-set_pose-2cc40ff62589f82e4621.json",
+					"name" : "set_pose",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "status_check::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-status_check-cc194aa457c46a5dd2f9.json",
+					"name" : "status_check",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "topic_nav2goal::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-topic_nav2goal-6e4dade8d8eab0453b40.json",
+					"name" : "topic_nav2goal",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-6326ca89caf077a7e6d6.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/yelle233/rm_vision_sentry/build/rm_behavior",
+		"source" : "/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

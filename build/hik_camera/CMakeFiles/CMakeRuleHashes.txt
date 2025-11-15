@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+b1abd6e7fd3a775a32247f267b91ae83 CMakeFiles/hik_camera_uninstall

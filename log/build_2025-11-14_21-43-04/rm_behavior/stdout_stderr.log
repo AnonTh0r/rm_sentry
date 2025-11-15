@@ -1,0 +1,17 @@
+[  7%] Built target rm_behavior_server
+[ 14%] Built target rm_behavior_client
+[ 21%] Built target action_client
+[ 28%] Built target home_check
+[ 35%] Built target rfid_check
+[ 42%] Built target status_check
+[ 50%] Built target game_status_check
+[ 57%] Built target enemy_detected
+[35m[1mConsolidate compiler generated dependencies of target set_operating_mode[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o[0m
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior::SetOperatingModeCondition::tick()[m[K’:
+[01m[K/home/yelle233/rm_vision_sentry/rm_behavior/rm_behavior/src/plugins/condition/set_operating_mode.cpp:18:45:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_mode[m[K’ was not declared in this scope
+   18 |     config().blackboard->set("target_mode", [01;31m[Ktarget_mode[m[K);
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/set_operating_mode.dir/build.make:76：CMakeFiles/set_operating_mode.dir/src/plugins/condition/set_operating_mode.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:386：CMakeFiles/set_operating_mode.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2
