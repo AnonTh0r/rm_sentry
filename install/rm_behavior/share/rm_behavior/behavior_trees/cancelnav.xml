@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4">
+
+  <BehaviorTree ID="StopNavOnEnemyBT">
+
+    <!-- 主循环 -->
+    <WhileDoElse>
+
+      <!-- 条件：是否检测到敌方装甲板 -->
+      <EnemyDetected armor_id="1;2;3;4;5;7"
+                     max_distance="8.0"
+                     key_port="{@detector_armors}"/>
+
+      <!-- 如果检测到敌人（EnemyDetected SUCCESS） -->
+      <Sequence>
+
+        <!-- 1. 停止当前导航动作（非常关键） -->
+        <CancelGoal action_name="navigate_to_pose"/>
+
+        <!-- 2. 计算攻击位置 -->
+        <AttackPose costmap_port="{@nav_globalCostmap}"
+                    tracker_port="{@tracker_target}"
+                    goal="{attack_pose}"
+                    topic_name="debug_attack_pose"/>
+
+        <!-- 3. 发布攻击位导航点 -->
+        <TopicNav2Goal goal="{attack_pose}" topic_name="/goal_pose"/>
+      </Sequence>
+
+      <!-- 如果未检测到敌人（EnemyDetected FAILURE） -->
+      <Sequence>
+
+        <!-- 正常导航（例如：接收外部目标点） -->
+        <TopicNav2Goal goal="{normal_goal}" topic_name="/goal_pose"/>
+
+      </Sequence>
+
+    </WhileDoElse>
+
+  </BehaviorTree>
+
+</root>

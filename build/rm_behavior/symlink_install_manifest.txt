@@ -48,6 +48,7 @@
 /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/herofollow.xml
 /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/mode_n_pose.xml
 /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/models.xml
+/home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/navigate1_decision.xml
 /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/rm_behavior.xml
 /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/launch/rm_behavior_launch.py
 /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/params/rm_behavior.yaml

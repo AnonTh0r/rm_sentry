@@ -1,0 +1,95 @@
+[0.033s] Invoking command in '/home/yelle233/rm_vision_sentry/build/rm_behavior': AMENT_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/rm_behavior -- -j4 -l4
+[0.202s] [  7%] Built target rm_behavior_server
+[0.236s] [ 14%] Built target rm_behavior_client
+[0.271s] [ 21%] Built target action_client
+[0.302s] [ 28%] Built target home_check
+[0.336s] [ 35%] Built target rfid_check
+[0.367s] [ 42%] Built target status_check
+[0.398s] [ 50%] Built target game_status_check
+[0.434s] [ 57%] Built target enemy_detected
+[0.465s] [ 64%] Built target set_operating_mode
+[0.496s] [ 71%] Built target set_pose
+[0.542s] [ 78%] Built target attack_pose
+[0.575s] [ 85%] Built target allybot
+[0.591s] [35m[1mConsolidate compiler generated dependencies of target nav2goal[0m
+[0.618s] [ 92%] Built target nav2goal
+[0.633s] [35m[1mConsolidate compiler generated dependencies of target topic_nav2goal[0m
+[0.657s] [100%] Built target topic_nav2goal
+[0.670s] Invoked command in '/home/yelle233/rm_vision_sentry/build/rm_behavior' returned '0': AMENT_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/yelle233/rm_vision_sentry/build/rm_behavior -- -j4 -l4
+[0.681s] Invoking command in '/home/yelle233/rm_vision_sentry/build/rm_behavior': AMENT_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/yelle233/rm_vision_sentry/build/rm_behavior
+[0.689s] -- Install configuration: ""
+[0.690s] -- Execute custom install script
+[0.691s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/rm_behavior/rm_behavior_client
+[0.691s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libhome_check.so
+[0.691s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/librfid_check.so
+[0.692s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libstatus_check.so
+[0.692s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libgame_status_check.so
+[0.692s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libenemy_detected.so
+[0.693s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libset_operating_mode.so
+[0.693s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libset_pose.so
+[0.693s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libattack_pose.so
+[0.693s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/liballybot.so
+[0.693s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libnav2goal.so
+[0.694s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/bt_plugins/libtopic_nav2goal.so
+[0.695s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/custom_types.hpp
+[0.695s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/allybot.hpp
+[0.695s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/attack_pose.hpp
+[0.695s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/nav2goal.hpp
+[0.696s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/send_goal.hpp
+[0.696s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/topic_nav2goal.hpp
+[0.696s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/action/tracker_pose.hpp
+[0.696s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/buff.hpp
+[0.696s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/enemy_detected.hpp
+[0.696s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/game_status_check.hpp
+[0.697s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/home_check.hpp
+[0.697s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/rfid_check.hpp
+[0.697s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/set_operating_mode.hpp
+[0.697s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/set_pose.hpp
+[0.697s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/plugins/condition/status_check.hpp
+[0.698s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/rm_behavior_client.hpp
+[0.698s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/include/rm_behavior/rm_behavior_server.hpp
+[0.698s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/library_path.sh
+[0.698s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/library_path.dsv
+[0.699s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libaction_client.so
+[0.699s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libhome_check.so
+[0.699s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/librfid_check.so
+[0.699s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libstatus_check.so
+[0.699s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libgame_status_check.so
+[0.700s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libenemy_detected.so
+[0.700s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libset_operating_mode.so
+[0.700s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libset_pose.so
+[0.700s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libattack_pose.so
+[0.701s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/liballybot.so
+[0.701s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libnav2goal.so
+[0.701s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/libtopic_nav2goal.so
+[0.701s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/lib/rm_behavior/rm_behavior_server
+[0.702s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/111.md
+[0.702s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/233.xml
+[0.702s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/base_behavior.xml
+[0.703s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/herofollow.xml
+[0.703s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/mode_n_pose.xml
+[0.703s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/models.xml
+[0.703s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/navigate1_decision.xml
+[0.716s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/behavior_trees/rm_behavior.xml
+[0.716s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/launch/rm_behavior_launch.py
+[0.717s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/params/rm_behavior.yaml
+[0.717s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/package_run_dependencies/rm_behavior
+[0.717s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/parent_prefix_path/rm_behavior
+[0.718s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/ament_prefix_path.sh
+[0.718s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/ament_prefix_path.dsv
+[0.718s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/path.sh
+[0.719s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/environment/path.dsv
+[0.719s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.bash
+[0.719s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.sh
+[0.719s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.zsh
+[0.720s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/local_setup.dsv
+[0.720s] -- Symlinking: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.dsv
+[0.731s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/packages/rm_behavior
+[0.731s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/ament_index/resource_index/rclcpp_components/rm_behavior
+[0.731s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.732s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.732s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/ament_cmake_export_libraries-extras.cmake
+[0.732s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/rm_behaviorConfig.cmake
+[0.732s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/cmake/rm_behaviorConfig-version.cmake
+[0.732s] -- Up-to-date symlink: /home/yelle233/rm_vision_sentry/install/rm_behavior/share/rm_behavior/package.xml
+[0.736s] Invoked command in '/home/yelle233/rm_vision_sentry/build/rm_behavior' returned '0': AMENT_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2:/home/yelle233/rm_vision_sentry/install/referee_interfaces:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/yelle233/rm_vision_sentry/install/behaviortree_ros2/lib:/home/yelle233/rm_vision_sentry/install/referee_interfaces/lib:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/lib:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/yelle233/rm_vision_sentry/install/referee_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/home/yelle233/rm_vision_sentry/install/auto_aim_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/yelle233/rm_vision_sentry/build/rm_behavior
